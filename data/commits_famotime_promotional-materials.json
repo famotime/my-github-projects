@@ -1,7 +1,205 @@
 {
-  "pushed_at": "2026-11-08T16:51:42Z",
-  "count": 10,
+  "pushed_at": "2026-11-27T14:58:29Z",
+  "count": 32,
   "commits": [
+    {
+      "sha": "9701692fb1545bad55adb78d5dfadb89d606ebad",
+      "message": "docs: update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-27T14:58:24Z",
+      "committer_date": "2026-11-27T14:58:24Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "f01326862c6d26670f3d55af43308637725dbf56",
+      "message": "docs: update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-27T14:46:22Z",
+      "committer_date": "2026-11-27T14:46:22Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "59514dadcd7999f058d1b11b0cd5bbcfb47f959e",
+      "message": "docs(ppt): 新增精简版产品路演演讲提示词",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-27T14:45:18Z",
+      "committer_date": "2026-11-27T14:45:18Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "9187ad56b8ee99a8e255bff719d8f7d21d018773",
+      "message": "docs(ppt): 刷新路演演讲词、补充价值总结并同步 P11 截图",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-27T14:41:29Z",
+      "committer_date": "2026-11-27T14:41:29Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "7fe862bbeebf5ad365a56d56b9c2a5a7da7a82db",
+      "message": "feat(ppt): 同步手工调整截图资产并调整模型配置页序",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-27T13:51:10Z",
+      "committer_date": "2026-11-27T13:51:10Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "77cbfb323063164ebc8ad951b356faf373c8e3d6",
+      "message": "feat(siyuan-mate): 新增灵犀小月 60 秒场景宣传片定稿工程与成片",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-25T15:51:38Z",
+      "committer_date": "2026-11-25T15:51:38Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "dc50ddb2b3a5cc8b160e47d5f0c6efa2cb824d53",
+      "message": "docs(siyuan-mate): 拆分未来演进为三页并移原全景页至备用素材",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-25T14:27:13Z",
+      "committer_date": "2026-11-25T14:27:13Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "0b2937d800d6a80743625798241e2a12896221f1",
+      "message": "docs(siyuan-mate): 精修路演 PPT 多处文案并重新生成演示稿",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-25T13:46:35Z",
+      "committer_date": "2026-11-25T13:46:35Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "3de7860edd89b98b59f30ef1384d1c9f59c2f83a",
+      "message": "docs(siyuan-mate): 更新路演 PPT 口径、新增五大领域分层页并优化排版",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-25T13:15:56Z",
+      "committer_date": "2026-11-25T13:15:56Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "82d235608dd48d1f1d82a3494666f3f3786db1b1",
+      "message": "feat(siyuan-mate-ppt): 优化 P27 情感价值页场景插画与文案排版",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-24T15:39:27Z",
+      "committer_date": "2026-11-24T15:39:27Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "f37d7ee0c180097102ef7a548a6d21c82df79a8d",
+      "message": "refactor(siyuan-mate-ppt): 优化P10角色卡片比例并重构P12人设分流与对齐布局",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-24T15:02:53Z",
+      "committer_date": "2026-11-24T15:02:53Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "cc6cfc287b0809b14f605656cf9bb131b7ab3604",
+      "message": "refactor(siyuan-mate-ppt): 合并目录章节、移置大暴走为备用素材并优化P10角色比例",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-24T14:39:32Z",
+      "committer_date": "2026-11-24T14:39:32Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "095088da70f3d42338ce0ce1c208a2ba4c74d2a0",
+      "message": "fix(siyuan-mate-ppt): 替换P11月牙晶石与田园草帽素材并重构路演PPT",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-24T13:39:46Z",
+      "committer_date": "2026-11-24T13:39:46Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1895f945c6d36bc4e546d2ad7f069101a42101f7",
+      "message": "docs(siyuan-mate): 优化路演 PPT 题跋、P7 插件及场景页右上角徽章",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-24T12:47:49Z",
+      "committer_date": "2026-11-24T12:47:49Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "674de2101acf0faf318b21d220f9c2d83eb91f47",
+      "message": "feat(siyuan-mate-ppt): 优化路演PPT并新增超级智能体架构与情感价值页",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-23T12:04:54Z",
+      "committer_date": "2026-11-23T12:04:54Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "19f4c0465acd5dae42e8ebb53cf319e0155a3d33",
+      "message": "feat(ppt): 新增联动场景页、补齐插件图标并同步讲稿",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-23T00:21:42Z",
+      "committer_date": "2026-11-23T00:21:42Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "f4497b660f1c532158b883a0982c0b10f202b31e",
+      "message": "仓库整理收尾：自研插件项目简介修订——标题改「可供调用的自研插件项目」、补充稿稿定 HTML 报告编辑器条目并收紧排版；旧名成片《思源灵犀·灵犀小月产品路演》删除入库；《灵犀·小月（手工编辑）》删除、由《灵犀·小月（初版手工编辑备份稿）》原",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-22T16:32:19Z",
+      "committer_date": "2026-11-22T16:32:19Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "6db9493a1eb1c48e32aa793c39ccc586a73e43ea",
+      "message": "P8/P11/P12 打磨 + 新增谜题游戏设计与书房道具两页 + P21 Muse 重写 + P23/P30 增强：P8 记忆页暮夜梦回卡降对比改淡柿底、示例全接地气（记一下我的生日／爱整洁·喜欢井井有条／第一篇万字长文完稿／昨晚把记重的",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-22T16:29:56Z",
+      "committer_date": "2026-11-22T16:29:56Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ef0f1b2aa5ba871e56b5bb10bc4034d3c55090c3",
+      "message": "P6/P7 按最新进展重做 + 新增生态全景页：P6 改「分发决策层·Jev 决策模型」（System One 原语协议 ~100ms 置信度校准、规则仅毫秒兜底，据 jevDecisionRouter 实测），三层各配楷体流转示例+丹柿结",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-22T15:44:18Z",
+      "committer_date": "2026-11-22T15:44:18Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "94424f292ef7f265218d285b4948d96bee0a2415",
+      "message": "封面「小月」染丹柿红 + 页码改原生页码域：deck.cjs 封面标题拆双 run（灵犀· 玄墨 26262B／小月 丹柿红 C4452E，逐项对齐手工编辑版与参考截图）+ footer 改 s.slideNumber 原生页码域（Powe",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-22T14:41:53Z",
+      "committer_date": "2026-11-22T14:41:53Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "d0b533048c564889b4745ac42329ac1457e35b86",
+      "message": "全库 node_modules 收敛到仓库根：根 package.json 声明 npm workspaces（siyuan-live-slides/film-150s 与 film-150s-en），puppeteer-core 25.1",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-10T00:34:45Z",
+      "committer_date": "2026-11-10T00:34:45Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "de834403e1c424107ba320750331008d8abc122b",
+      "message": "依赖环境瘦身：ffmpeg/ffprobe 移出 node_modules 改走系统 PATH——删除即现四影片工程共 1.73GB 重复依赖（ffmpeg-static 5.3.0 + ffprobe-static 3.1.0 重复安装 ",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-10T00:32:33Z",
+      "committer_date": "2026-11-10T00:32:33Z",
+      "login": "famotime"
+    },
     {
       "sha": "f4ccf6a05cd963cfad592f69409b65c4a64a5c93",
       "message": "EN 同步 #12 即现 siyuan-live-slides v2 口径：两支英文宣传片按 v2 中文工程逐项镜像重排（30s：--- 分页开场+分页徽章、动态蒙版揭幕卡、0 deps/0 pollution 大字报、AI paginat",

@@ -1,7 +1,25 @@
 {
-  "pushed_at": "2026-11-22T10:01:10Z",
-  "count": 335,
+  "pushed_at": "2026-11-22T14:31:25Z",
+  "count": 337,
   "commits": [
+    {
+      "sha": "20ddf2dfcdfe5b14c481cdcadbce69ec11fa5dd9",
+      "message": "feat(ai): 支持逐段翻译的正文标题翻译与断点续译",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-22T13:34:00Z",
+      "committer_date": "2026-11-22T13:34:00Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "c65d16f35a6c77615517baef2ba0131acb9f2484",
+      "message": "feat(dynamic-outline): 已打开文档面板支持悬浮关闭页签",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-22T11:15:24Z",
+      "committer_date": "2026-11-22T11:15:24Z",
+      "login": "famotime"
+    },
     {
       "sha": "ba97a5e5590bec1c518b99d651765c9372ec8176",
       "message": "fix(clipboard): 适配 Electron 44 剪贴板 API 修复文件与图像复制",

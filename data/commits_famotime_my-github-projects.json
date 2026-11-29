@@ -1,7 +1,16 @@
 {
-  "pushed_at": "2026-11-22T12:52:03Z",
-  "count": 8,
+  "pushed_at": "2026-11-22T13:00:40Z",
+  "count": 9,
   "commits": [
+    {
+      "sha": "9b54cd2716e40612a8d314fc58db8f247e1d77b8",
+      "message": "chore: 每周自动刷新数据缓存与可视化报告 [skip ci]",
+      "author_name": "github-actions[bot]",
+      "author_email": "41898282+github-actions[bot]@users.noreply.github.com",
+      "date": "2026-11-22T13:00:39Z",
+      "committer_date": "2026-11-22T13:00:39Z",
+      "login": "github-actions[bot]"
+    },
     {
       "sha": "175c7b6d27e77447a6d59cfa5c55909f89e22846",
       "message": "docs(pages): 刷新部署指南与实际配置保持一致（方案四改为 weekly-update 定时更新流程）",

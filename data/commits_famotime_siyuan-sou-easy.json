@@ -1,7 +1,43 @@
 {
-  "pushed_at": "2026-11-20T22:34:09Z",
-  "count": 213,
+  "pushed_at": "2026-11-28T13:03:19Z",
+  "count": 217,
   "commits": [
+    {
+      "sha": "ee1d3d87df4c6dcad4aff2b54b4f28fea05b0a4f",
+      "message": "feat(global-search): 支持右侧栏搜索结果点击后变色区分已访问条目",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-28T13:03:17Z",
+      "committer_date": "2026-11-28T13:03:17Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "81c27f686376a07926f880827ab0a22302ab6eb1",
+      "message": "style(panel): 紧凑化搜索弹窗横向布局并改用 Grid 自适应对齐",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-23T12:44:38Z",
+      "committer_date": "2026-11-23T12:44:38Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ec94717faf425be03833398951abc5ee3b6b12bd",
+      "message": "feat(global-export): 精简搜索结果导出格式并支持按需分组",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-22T07:20:17Z",
+      "committer_date": "2026-11-22T07:20:17Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "7fb09c9e77f7a00daeaea3fd16e07af56b2cfcb2",
+      "message": "fix(hotkey): 修复快捷键清空未生效与第三方代码编辑器冲突",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-21T03:51:07Z",
+      "committer_date": "2026-11-21T03:51:07Z",
+      "login": "famotime"
+    },
     {
       "sha": "42bff4b9e69bddc37ecd4de693f7c24ed3885486",
       "message": "fix(global): 遗留项轮 RF-201~204——跨块校验误杀修复、i18n 补齐、窗口化渲染与风格清理",

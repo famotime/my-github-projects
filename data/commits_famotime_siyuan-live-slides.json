@@ -1,7 +1,79 @@
 {
-  "pushed_at": "2026-11-22T11:16:25Z",
-  "count": 217,
+  "pushed_at": "2026-11-27T14:01:49Z",
+  "count": 225,
   "commits": [
+    {
+      "sha": "f58dec54aad3bb684340353cfcac04edf025f34d",
+      "message": "feat(align): 新增元素对齐高级配置并修复有序列表序号渲染",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-27T14:01:45Z",
+      "committer_date": "2026-11-27T14:01:45Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "135615abc2d3b292a7769115784a462120e33da5",
+      "message": "fix(list): 对齐列表项下的子列表项与普通文本内容",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-27T13:28:56Z",
+      "committer_date": "2026-11-27T13:28:56Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "fec24f4896442ad31afd7666d6b8f78c97373785",
+      "message": "fix(theme): 支持H4及以下页面标题应用全局主题样式",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-27T12:48:53Z",
+      "committer_date": "2026-11-27T12:48:53Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "e0bceca03ccf41d3490c7191766c71bcc72d5211",
+      "message": "feat(page): 新增页面隐藏配置并在预览放映与导出中跳过",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-26T14:34:01Z",
+      "committer_date": "2026-11-26T14:34:01Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "773e30a828afcc04250c29cd38497dcfe73591f8",
+      "message": "fix(layout): 修复图右与图左布局文字区域页边距未跟随设置的问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-24T14:33:23Z",
+      "committer_date": "2026-11-24T14:33:23Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "8b70f15a2d92dc9f7a5e1a917b792f0e01967e1a",
+      "message": "chore(release): 升级版本至 v1.5.3",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-23T14:45:58Z",
+      "committer_date": "2026-11-23T14:45:58Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "26fcd0ae0a555e1be24fa6890b7d73229a78f243",
+      "message": "fix(compiler): 修复带思源行内 IAL 属性的图片无法显示问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-22T16:16:17Z",
+      "committer_date": "2026-11-22T16:16:17Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "8f209c21b638e63c1bc89b507a2cfb0a6c60e4c0",
+      "message": "fix(styles): 修复思源外观样式同步与加粗变色丢失问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-22T12:35:47Z",
+      "committer_date": "2026-11-22T12:35:47Z",
+      "login": "famotime"
+    },
     {
       "sha": "ae24b50f1d189bef2f1a786bdc8ce69af6fcfebf",
       "message": "fix(lightbox): 修复预览和放映状态下点击视频无法弹出灯箱播放的问题",

@@ -1,7 +1,97 @@
 {
-  "pushed_at": "2026-11-20T15:32:37Z",
-  "count": 217,
+  "pushed_at": "2026-11-28T15:07:58Z",
+  "count": 227,
   "commits": [
+    {
+      "sha": "9c6769d28b6d4bffe5eb56509c9f4f1128b1e99a",
+      "message": "fix(chat): 优化分体按钮下拉菜单自适应向上弹出避免底部遮挡",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-28T14:23:14Z",
+      "committer_date": "2026-11-28T14:23:14Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "9d1da940a0be154ceec03dac64479fa7b58bcbb5",
+      "message": "docs(art-design): 新增路演结语三款候选视觉背景素材",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-28T14:10:26Z",
+      "committer_date": "2026-11-28T14:10:26Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "5864cda582c909126a45803f6dff6a04c8cab930",
+      "message": "feat(bus): 更新灵犀专属 SVG 图标为灵狐几何印记并同步测试",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-28T14:09:53Z",
+      "committer_date": "2026-11-28T14:09:53Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ae1d7d439ee89801b8d80045f688d3839ff90a55",
+      "message": "docs(art): 更新美术资产规范与替换指南",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-28T14:09:40Z",
+      "committer_date": "2026-11-28T14:09:40Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "967d435e2cfd55597e4d1bfc97ef34c42dbf01d1",
+      "message": "feat(chat): 确认执行按钮支持分体下拉菜单与自动执行",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-28T13:44:33Z",
+      "committer_date": "2026-11-28T13:44:33Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "aa566fbfb3690772a9482be101d401c553869fb3",
+      "message": "fix(chat): 收敛气泡浮动操作按钮触发范围至消息文本主体",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-28T13:21:20Z",
+      "committer_date": "2026-11-28T13:21:20Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "b71a632115b919021568399b2f327703b015a644",
+      "message": "feat(chat): 支持将历史提问钉住为快捷指令及预置指令删除恢复",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-28T13:16:48Z",
+      "committer_date": "2026-11-28T13:16:48Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "7f8b6cab6e9e491109bddb417c205686559314bf",
+      "message": "docs(art-design): 新增路演 P27 情感价值四场景静态插画",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-24T15:39:30Z",
+      "committer_date": "2026-11-24T15:39:30Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "576babf7f8c6bcbe021c8a8cfb0b0e030007c386",
+      "message": "fix(art): 修正月牙晶石与田园草帽佩饰美术素材",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-24T13:40:36Z",
+      "committer_date": "2026-11-24T13:40:36Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "551f6a01a8ebf8f05b45f8203d1506414fa802b3",
+      "message": "feat(study): 规划书斋道具梯级灵气购买值并收敛三大初始配置",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-20T16:19:58Z",
+      "committer_date": "2026-11-20T16:19:58Z",
+      "login": "famotime"
+    },
     {
       "sha": "fa9e2005246cfbc0e2c0f5ff9f2b02c6173f89a4",
       "message": "docs: update",
