@@ -1,7 +1,214 @@
 {
-  "pushed_at": "2026-11-08T02:03:05Z",
-  "count": 33,
+  "pushed_at": "2026-12-06T00:43:12Z",
+  "count": 56,
   "commits": [
+    {
+      "sha": "693bab2709a165af0e648641664aa12f6df17b5a",
+      "message": "chore(release): 升级版本至 v1.0.0",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:43:04Z",
+      "committer_date": "2026-12-06T00:43:04Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "65b6e854d4da2f9ba1e5db344b8c86b3c13aa96e",
+      "message": "update icon",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:19:41Z",
+      "committer_date": "2026-12-06T00:19:41Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "963a97a02d76c9979f48740fc1369511c1285e32",
+      "message": "feat(release): 支持发布 GitHub 草稿待人工审核后发布",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:19:20Z",
+      "committer_date": "2026-12-06T00:19:20Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "cb420030c1305112b1f6723067ed296cae380c09",
+      "message": "docs(changelog): 补充 v1.0.0 更新日志与发布日期",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:19:16Z",
+      "committer_date": "2026-12-06T00:19:16Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "4b3744d026dc92f8613e68cc8451e4ca9ef0dbef",
+      "message": "feat(filter): 顶部排序菜单新增任务时间范围筛选",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T23:52:25Z",
+      "committer_date": "2026-12-05T23:52:25Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "998691131a44534d531920b61b7d904860b4e853",
+      "message": "fix(block-ref): 复用 SQL 工具、补充区间防御并修复 Lint",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T06:10:48Z",
+      "committer_date": "2026-12-05T06:10:48Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "6ab93b347867cde58ac31a4f8327cb987f505727",
+      "message": "fix(data): 合并 PR #2 正确显示任务块引锚文本并添加下划线",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T05:58:59Z",
+      "committer_date": "2026-12-05T05:58:59Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "0edde8d7bf98c716313b0d7e48c91b224af058e6",
+      "message": "docs(audit): 刷新状态机审计文档修复状态",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-18T22:57:17Z",
+      "committer_date": "2026-11-18T22:57:17Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "4b4044b43fc4f3ad263e7315e20d08e84ae3cef3",
+      "message": "fix(app): 折叠键修剪与关键字过滤防抖",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-18T22:56:27Z",
+      "committer_date": "2026-11-18T22:56:27Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "6a9618efc7639e34386315f1c4b979c71d84565d",
+      "message": "fix(ui): 键盘导航 scoped 查询与定时器/挂载防御",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-18T22:55:31Z",
+      "committer_date": "2026-11-18T22:55:31Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "50add73185e831990f1f09610dd98c4a7e459e14",
+      "message": "fix(app): 撤销标记移至写回确认回调，杜绝乐观提交与回滚不一致",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-18T22:54:36Z",
+      "committer_date": "2026-11-18T22:54:36Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "d93aaeaf34798f5c62676153ba8c3492bea2b2b9",
+      "message": "fix(data): useDocList 加载纪元守卫与缓存语义澄清",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-18T22:54:13Z",
+      "committer_date": "2026-11-18T22:54:13Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "6b0b47211fc84e2aebf23992e4f06cf01e0501cb",
+      "message": "fix(config): 跨实例配置同步扩展为全字段等值回灌",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-18T22:53:07Z",
+      "committer_date": "2026-11-18T22:53:07Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "21c3c0f7539abb003c234e38455ca0e1ff7a767a",
+      "message": "refactor(scope): normalizeScope 收口范围选择字段矩阵",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-18T22:52:03Z",
+      "committer_date": "2026-11-18T22:52:03Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1ec4f6993cb8fd7475605c1e686fc0a8d1443964",
+      "message": "fix(app): 刷新引入请求纪元并分层错误展示",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-18T22:50:07Z",
+      "committer_date": "2026-11-18T22:50:07Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "b0827d3f6427deef1c339a44424146e5879da738",
+      "message": "fix(state): 写回状态机串行排水与服务端确认态快照",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-18T22:49:08Z",
+      "committer_date": "2026-11-18T22:49:08Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "5871bb310da6bde82a510caf0f4ece8de6785d14",
+      "message": "docs(audit): 落盘隐式状态机审计与修复计划",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-18T22:49:07Z",
+      "committer_date": "2026-11-18T22:49:07Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "b6210ae4ac3d62c50b9cb3b45c80bcc8cd25b366",
+      "message": "refactor(core): 按审计决策实施 8 项遗留改进",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-18T21:18:18Z",
+      "committer_date": "2026-11-18T21:18:18Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "36c5bca17d2fcb0c7273ac398e9206458039433b",
+      "message": "fix(config): 修复 statusFilter 对象形态持久化失效并清理遗留问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-18T20:45:21Z",
+      "committer_date": "2026-11-18T20:45:21Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "d5735586b06cde90d4dc729b8cbc3087d9389d9a",
+      "message": "refactor(core): 抽取写回状态机与共享逻辑，修复 statusFilter 防御校验",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-18T16:13:33Z",
+      "committer_date": "2026-11-18T16:13:33Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1080007fad2789555a491d027a8e13d52ce07517",
+      "message": "feat(scope): 支持查看范围与任务状态筛选的持久化保持",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-14T15:47:50Z",
+      "committer_date": "2026-11-14T15:47:50Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "596d05fe36c226bdc1ffe40aaf3f42a357c1d24d",
+      "message": "fix: 清理任务图标的 span 包装并保留块引下划线",
+      "author_name": "Xinjie",
+      "author_email": "xinjie_zhou@163.com",
+      "date": "2026-11-13T07:48:40Z",
+      "committer_date": "2026-11-13T07:48:40Z",
+      "login": "xinjie-zhou"
+    },
+    {
+      "sha": "125555fcb94ca6820bf0801307899561f0bf869b",
+      "message": "fix: 展示任务块引锚文本并添加下划线",
+      "author_name": "Xinjie",
+      "author_email": "xinjie_zhou@163.com",
+      "date": "2026-11-13T07:08:43Z",
+      "committer_date": "2026-11-13T07:08:43Z",
+      "login": "xinjie-zhou"
+    },
     {
       "sha": "d6a49f1a74cc18f0374e54919eb551255161c6ae",
       "message": "feat(favorite): 文档悬浮工具栏支持一键收藏至常用路径收藏夹",

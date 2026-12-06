@@ -1,7 +1,79 @@
 {
-  "pushed_at": "2026-11-15T11:22:55Z",
-  "count": 143,
+  "pushed_at": "2026-12-05T15:16:03Z",
+  "count": 151,
   "commits": [
+    {
+      "sha": "3f2fc42f260096c99cd3c7db3241461e41794769",
+      "message": "refactor(core): 完善素材吸收守卫、多语言与类型检查门禁",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T14:59:41Z",
+      "committer_date": "2026-12-05T14:59:41Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "9b37a3bead2b94e3a7fd7afedfa057cce2f01baa",
+      "message": "fix(core): 修复反链面板多处缺陷、泄漏与低效逻辑",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T14:42:20Z",
+      "committer_date": "2026-12-05T14:42:20Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "dfab31e557c7923937f20c3f40bf2fd2186a0563",
+      "message": "docs(designs): 移除已删除的素材整合与物理块重构设计文档",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T14:20:29Z",
+      "committer_date": "2026-12-05T14:20:29Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "752561d5838967b21e27308bcf57224d790ad1f3",
+      "message": "fix(panel): 修复反链面板顶部卡片遮挡思源菜单问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T14:20:25Z",
+      "committer_date": "2026-12-05T14:20:25Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "de90252ad8b2dae2509226870c259eb00853bc52",
+      "message": "chore(release): 升级版本至 v0.9.5",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T14:12:05Z",
+      "committer_date": "2026-12-05T14:12:05Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "6754322fad96ff20172f18d0c0935fa92934cb06",
+      "message": "perf(backlink): 修复侧栏持续转圈并优化反链查询性能",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T14:03:47Z",
+      "committer_date": "2026-12-05T14:03:47Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "732b1b9dc5603e9d3e076068d9ff58fd68641c9e",
+      "message": "fix(panel): 修复切换全局上下文层级时侧栏异常退出与 WebSocket 报错",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-15T13:11:18Z",
+      "committer_date": "2026-11-15T13:11:18Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "efd94c32fe27896498b6cca36f36929f80cded1b",
+      "message": "fix(dock): 修复侧栏宿主CSS权重覆盖隐藏机制导致的多侧栏并存问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-15T12:38:24Z",
+      "committer_date": "2026-11-15T12:38:24Z",
+      "login": "famotime"
+    },
     {
       "sha": "00e981f2064ec9923e44ed4e43e2684f9de18006",
       "message": "fix(dock): 修复右侧栏文档控制栏吸顶与悬浮内容覆盖问题",

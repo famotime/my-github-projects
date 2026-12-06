@@ -1,7 +1,133 @@
 {
-  "pushed_at": "2026-11-15T09:09:34Z",
-  "count": 150,
+  "pushed_at": "2026-12-05T02:10:51Z",
+  "count": 164,
   "commits": [
+    {
+      "sha": "4f4d20b11297722c74d1d3474fdb525e3b0dc2d5",
+      "message": "chore(release): 升级版本至 v1.3.0",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T02:10:27Z",
+      "committer_date": "2026-12-05T02:10:27Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "941a9210f0b1759f6828213a01a32332dc73a123",
+      "message": "fix(ci): 修复发版工作流依赖构建与 Node 24 兼容问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T02:10:23Z",
+      "committer_date": "2026-12-05T02:10:23Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "6751ab57d643ba06483bf6fba3050a042a85fa42",
+      "message": "feat(editor): 接入编辑器功能开关联动过滤并改用 link 依赖",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-25T12:04:16Z",
+      "committer_date": "2026-11-25T12:04:16Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "b0e0dc7c8930e672101c49d9506d30debf96c6c2",
+      "message": "fix(editor): 补充图片编辑弹窗缺失的 t 导入",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-22T09:21:23Z",
+      "committer_date": "2026-11-22T09:21:23Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "372f78637933411269657cf5bb6e08cda9589a62",
+      "message": "docs(audit): 刷新修复跟踪状态——P0 全修/P1 19+3 暂缓/P2 11+1 部分",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-15T10:06:56Z",
+      "committer_date": "2026-11-15T10:06:56Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "b560995bde69a3b489987209b55a2e5232265a74",
+      "message": "fix(cache): 库存扫描在途去重与快照写单飞",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-15T10:05:39Z",
+      "committer_date": "2026-11-15T10:05:39Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "21d2fde58cc3c4e2b527b77568825d3bacc18920",
+      "message": "fix(repo): P2 卫生批次——伪 mtime/卸载对称清理/原子写/SQL 转义/缩略图缓存",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-15T10:03:26Z",
+      "committer_date": "2026-11-15T10:03:26Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "709c48ac3a8e6ddb509a3b5c926dccf9ae1be89a",
+      "message": "fix(dedup): 归一化门禁收敛与缓存写队列化",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-15T09:54:17Z",
+      "committer_date": "2026-11-15T09:54:17Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "223b715cd3f99ba1af9a2c6ca4fadb498e6ec73b",
+      "message": "fix(editor): 编辑器代次保护/保存守卫/Esc 分层/确认队列四项修复",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-15T09:50:11Z",
+      "committer_date": "2026-11-15T09:50:11Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "a30ac56779546232936ce65e5cd0f10ed265f60a",
+      "message": "fix(workflow): 装配段序/重命名补偿/孤儿清理/缓存失效下沉四项修复",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-15T09:40:35Z",
+      "committer_date": "2026-11-15T09:40:35Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "fd882af88bd49b4c0b4ef744e0f7c3d1f26febf8",
+      "message": "fix(cleanup): 删除路径审计完整性与部分失败语义四项修复",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-15T09:33:52Z",
+      "committer_date": "2026-11-15T09:33:52Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ecc5bb69ee1615db53a839db20898590b133dc02",
+      "message": "fix(ui): AssetsManager 扫描态不变式与交互守卫六项修复",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-15T09:27:05Z",
+      "committer_date": "2026-11-15T09:27:05Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "18ebbcbe44f4d179f890e2fa98bac75e3480dc14",
+      "message": "fix(storage): 写删除假成功三连修——兜底校验/modTime 毫秒口径/delete 返回值",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-15T09:18:50Z",
+      "committer_date": "2026-11-15T09:18:50Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "b8e0368757ac78a01de9a238181d85af786ed422",
+      "message": "fix(rollback): P0 并发回滚防护——关闭通道统一守卫 + 引擎批次执行锁",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-15T09:16:39Z",
+      "committer_date": "2026-11-15T09:16:39Z",
+      "login": "famotime"
+    },
     {
       "sha": "12e011cf56bbb33535e3cb3b97cf9c54f9cf41b5",
       "message": "docs(audit): 全库隐式状态机审计报告与修复跟踪表落盘",

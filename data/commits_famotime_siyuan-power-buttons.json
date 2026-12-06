@@ -1,7 +1,97 @@
 {
-  "pushed_at": "2026-11-03T23:14:42Z",
-  "count": 141,
+  "pushed_at": "2026-12-05T15:19:43Z",
+  "count": 151,
   "commits": [
+    {
+      "sha": "7ed7007c8c8f715ca8bfbfe82621692d4836f254",
+      "message": "feat(dock): 新增插件侧栏快捷入口悬浮球与最近插件环形切换",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T15:19:34Z",
+      "committer_date": "2026-12-05T15:19:34Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ca96bfcf937da56daef89734d447b9fc3f540541",
+      "message": "fix(dock): 修复点击侧栏中其他插件侧栏按钮后侧栏弹回的问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T14:45:12Z",
+      "committer_date": "2026-12-05T14:45:12Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "75d82b0ab9758b49835b260ce2da4faeb2eaf8a0",
+      "message": "update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T13:11:58Z",
+      "committer_date": "2026-12-05T13:11:58Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "f6638630791e406bf26b5030d08fb2c48180820a",
+      "message": "feat(dock): 优化右侧栏全局搜索、纯图标紧凑模式与插件组图标展示",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T13:11:17Z",
+      "committer_date": "2026-12-05T13:11:17Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1767be781e52409febd5b402c891a39698ee4e60",
+      "message": "feat(settings): 导入导出配置移至顶部工具栏并优化自定义调色板按钮",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T12:35:12Z",
+      "committer_date": "2026-12-05T12:35:12Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "4d52736164e108c7a237b2043fc1e7f53d7d4a51",
+      "message": "feat(compat): 适配思源 v3.8.12 主菜单标识 barMainMenu 并兼容旧版",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-24T12:10:02Z",
+      "committer_date": "2026-11-24T12:10:02Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "f4f80b9fa1d6c1e7c025206377f427f05a0d3d3b",
+      "message": "feat(settings): 设置页标题区新增插件图标显示，原图标去背景处理",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-07T08:45:08Z",
+      "committer_date": "2026-11-07T08:45:08Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "2477117b57bfdb41f50a67ffceb100cab0478f8a",
+      "message": "feat(settings): 设置界面新增手动保存/取消与关闭按钮，按钮列表两列排布",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-07T08:26:10Z",
+      "committer_date": "2026-11-07T08:26:10Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "24a6147293d7c8959f2f68b0ce57349bd64e93a8",
+      "message": "feat(settings): 点击序列编辑器支持选择器解析检查、试运行与速查提示",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-07T03:37:56Z",
+      "committer_date": "2026-11-07T03:37:56Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "fabd3ee682e6b53a2e2d2cbaf803bb33e4f8f779",
+      "message": "fix(presets): 语言切换按钮适配思源 3.8 设置页改版并改用内核接口实现",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-07T02:43:12Z",
+      "committer_date": "2026-11-07T02:43:12Z",
+      "login": "famotime"
+    },
     {
       "sha": "7e19dda07277b620d0f3d281cab8605e0c804df9",
       "message": "chore: 清理全量存量 ESLint 问题",

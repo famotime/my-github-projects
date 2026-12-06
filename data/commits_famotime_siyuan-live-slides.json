@@ -1,7 +1,475 @@
 {
-  "pushed_at": "2026-11-27T14:01:49Z",
-  "count": 225,
+  "pushed_at": "2026-12-03T16:04:10Z",
+  "count": 277,
   "commits": [
+    {
+      "sha": "bb83f18435ba1bf6327b14567a9b280d673cda3b",
+      "message": "fix(bg-motion): 优化飘雪动态背景随机分布与视差飘落",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-03T12:31:40Z",
+      "committer_date": "2026-12-03T12:31:40Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "67ea7108afd20fbfb4357ebd4aef784abf97ec50",
+      "message": "refactor(ui): 合并精简演示背景预设并调整色卡排序",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-02T16:29:16Z",
+      "committer_date": "2026-12-02T16:29:16Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "fbd34df77159b0fdcfe1d61c146bff1c3da20a34",
+      "message": "feat(themes): 强化六套风格主题版式区分并实现主题与演示背景联动",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-02T15:58:57Z",
+      "committer_date": "2026-12-02T15:58:57Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "66fb0ada55b8eced1dce9f12ec8d24b3665770fe",
+      "message": "doc: update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-02T14:55:57Z",
+      "committer_date": "2026-12-02T14:55:57Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "55268a64a7a7d177ca99abe11f5e5c14e58207ab",
+      "message": "refactor(slides): 完成 Phase 8 模块解耦与代码去重 (RF-047~RF-053)",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-02T14:16:06Z",
+      "committer_date": "2026-12-02T14:16:06Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "f5d392579a404e0e51c72cdd965cb675656e5c58",
+      "message": "fix(remote): 修复二维码纠错生成并新增免命令行一键开服、弹窗防翻页及工具栏入口",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-02T13:37:48Z",
+      "committer_date": "2026-12-02T13:37:48Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "5cda06c995b7be3d2915f5391bb12bfb55c8a378",
+      "message": "fix(remote): 修复沙箱 HTTPS 混合内容拦截、二维码破图及虚拟网卡 IP 抢占问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-02T13:19:17Z",
+      "committer_date": "2026-12-02T13:19:17Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1b17eea376aa1026d8fcbbed2ca8bb3a4c3f009e",
+      "message": "docs: 刷新全量用户指南、技术规格、结构文档与移植评估落实状态",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-02T10:22:18Z",
+      "committer_date": "2026-12-02T10:22:18Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ca272f7425a1eba0ade3026d7630b9176cc1f6d8",
+      "message": "refactor(export): 拆分 standalone 离线渲染分节 slide-rendering.ts",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-02T10:19:14Z",
+      "committer_date": "2026-12-02T10:19:14Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "d60484547de5baf05f91f619094b58e2910eb2de",
+      "message": "feat(remote,parallax): 支持遥控导出配置、沙箱遥控接入及分层视差与路径时间线联动",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-02T10:17:19Z",
+      "committer_date": "2026-12-02T10:17:19Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "dbe9db33d30fcac850f3e1f19b96c387d1076948",
+      "message": "refactor(styles): 收敛沙箱与 PDF 主题样式源并增加动态背景失焦节能暂停",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-02T10:11:43Z",
+      "committer_date": "2026-12-02T10:11:43Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "f3d02049d5c5fd51b77d9915987f68911df5d026",
+      "message": "feat(ui): 文档全局配置面板补齐交错入场、动态背景与卡片风格默认入口",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-02T10:07:06Z",
+      "committer_date": "2026-12-02T10:07:06Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "36a6dc5abec9416b2518b5918e25f9a23511561d",
+      "message": "feat(export): standalone 离线播放器补齐 v-click 逐步呈现与步进调度",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-02T10:06:08Z",
+      "committer_date": "2026-12-02T10:06:08Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "2e5937400c83822fb7b27965d2c2e5c6b32f8d89",
+      "message": "feat(sandbox): 沙箱播放端补齐 B/W 黑屏与白屏控场遮罩",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-02T10:02:05Z",
+      "committer_date": "2026-12-02T10:02:05Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "d737745b65e39610959b2626ff03cf8c5c8084e3",
+      "message": "fix(a11y): 补齐旧版动效与沙箱转场的 prefers-reduced-motion 无障碍降级",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-02T10:00:05Z",
+      "committer_date": "2026-12-02T10:00:05Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "95a827f8bf913168b919de780b0dac21cafb8e03",
+      "message": "fix(card-style): 修复沙箱列表项玻璃拟态卡片样式未命中问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-30T16:17:44Z",
+      "committer_date": "2026-11-30T16:17:44Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "9ea560151eea129d9b01c182fe84a3a60f6c7a92",
+      "message": "fix(bg-motion): 修复沙箱预览与放映端背景推拉未继承背景图问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-30T16:01:45Z",
+      "committer_date": "2026-11-30T16:01:45Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "0eb70ef04ceea9e0457b251e3786828a82cd24c5",
+      "message": "fix(bg-motion): 修复极光与颗粒动态背景在预览和放映时不明显问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-30T15:46:50Z",
+      "committer_date": "2026-11-30T15:46:50Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "5ebf521166010581a08eb9eae1b43991a7dedc2e",
+      "message": "docs: update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-30T15:32:06Z",
+      "committer_date": "2026-11-30T15:32:06Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "8e4f3fcf974cc00901b7f9d5902f399cb347518e",
+      "message": "refactor(phase7): 完成遗留观察项收敛重构 (RF-041~RF-046)",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-30T13:43:21Z",
+      "committer_date": "2026-11-30T13:43:21Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "e482cdb2333a58519423468aa507ca2815d23bbe",
+      "message": "refactor: Phase 6 全仓模块解耦与动效词表收口 (RF-031~RF-040)",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-30T00:24:53Z",
+      "committer_date": "2026-11-30T00:24:53Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "787571f834e475650e3349a5ad7ff8032e4ec5f3",
+      "message": "docs(评估报告): 4.3/4.4 批次补充实施方案文档引用",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T23:12:09Z",
+      "committer_date": "2026-11-29T23:12:09Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "3aea0862915bfb1393d56470bf2814321c094f65",
+      "message": "fix(ui): 补齐 P2 描线入场（draw）的试播舞台类与网格迷你演示",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T22:57:50Z",
+      "committer_date": "2026-11-29T22:57:50Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "2d5ef38cd2ddbbba9d18dc5078c6188bf5f0a73f",
+      "message": "Merge branch 'feat/motion-preview'",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T22:54:28Z",
+      "committer_date": "2026-11-29T22:54:28Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "858f37a1ab42316b3c5501e5f009772c052bd038",
+      "message": "feat(ui): 试播舞台补齐 5 种入场动效与版式悬停示例卡片",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T22:52:24Z",
+      "committer_date": "2026-11-29T22:52:24Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "e13d15dd4ea9008c7f199b6e3643609368d292aa",
+      "message": "docs(p2): P2 批次实施记录与整批验收状态更新",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T17:21:59Z",
+      "committer_date": "2026-11-29T17:21:59Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "c9883c7d71d93297e1f2942f0344c0d8ed9d8912",
+      "message": "feat(remote): 手机遥控放映（P2-5）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T17:19:46Z",
+      "committer_date": "2026-11-29T17:19:46Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "6247183000ec868f510bea5519a50bd180e73018",
+      "message": "feat(anim): odo 翻牌滚轮 / marquee 跑马灯（P2-4）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T17:03:25Z",
+      "committer_date": "2026-11-29T17:03:25Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ddce394680f443635e72f90be0ab3df5f18337e2",
+      "message": "feat(motion-path): CSS Motion Path 元素沿路径运动（P2-3）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T16:53:49Z",
+      "committer_date": "2026-11-29T16:53:49Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "16edf28593ec1ca547dd83f400093a5313914d5b",
+      "message": "feat(card-style): 玻璃拟态卡片风格（P2-2）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T16:44:16Z",
+      "committer_date": "2026-11-29T16:44:16Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "11904eb65e07aed7397fbbb4d35e38656115794b",
+      "message": "feat(parallax): 页面 3D 鼠标视差（P2-1）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T16:36:35Z",
+      "committer_date": "2026-11-29T16:36:35Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "dae95f3a74f763c0d4a859e4ee5ec26a47b4b1d1",
+      "message": "docs(p1): P1 批次实施记录与整批验收状态更新（M6）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T16:11:36Z",
+      "committer_date": "2026-11-29T16:11:36Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "242f37b42968290e8e01271a596ef4a63566176e",
+      "message": "feat(presenter): 放映工具增量：批注/激光笔/idle/B-W/触摸滚轮（P1-4）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T16:10:49Z",
+      "committer_date": "2026-11-29T16:10:49Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "80cf582e6b771fb8ab0e01c862981aecc1c657a9",
+      "message": "feat(theme): 主题库扩充子批 2：oriental/chalkboard/blueprint（P1-3）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T15:57:28Z",
+      "committer_date": "2026-11-29T15:57:28Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "6b7606b29b56298c661685e306d0c99cc97388aa",
+      "message": "feat(theme): 主题库扩充子批 1：swiss/aurora/luxury（P1-3）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T15:52:05Z",
+      "committer_date": "2026-11-29T15:52:05Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "e887b56c7f06611bf29a0f6991eb9ab87c57d4c8",
+      "message": "feat(background): 动态背景 4 预设与 Ken Burns 背景推拉（P1-2）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T15:42:29Z",
+      "committer_date": "2026-11-29T15:42:29Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "78fd75b4d99d3db5967be9845288e808d4c0c15f",
+      "message": "feat(motion): SVG draw 描线入场预设（P1-6）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T15:32:23Z",
+      "committer_date": "2026-11-29T15:32:23Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "c043d32f64220e70c01e57d0a08851639e689c25",
+      "message": "feat(layout): versus 对比版式与 fact 数据条增强（P1-5）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T15:27:11Z",
+      "committer_date": "2026-11-29T15:27:11Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "b6718c4b00d354335f1e1dbf3a75daf5bcb6ea06",
+      "message": "feat(export): standalone 幽灵节点页面转场机制补齐（P1-1）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T15:08:54Z",
+      "committer_date": "2026-11-29T15:08:54Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "e827336882cb8cb480c7c7e3c71ccd7b85613810",
+      "message": "chore: 忽略 .zcode 工具状态目录",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T14:50:21Z",
+      "committer_date": "2026-11-29T14:50:21Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "aa2d0f3713c8fb713773e0a0122cd5e9af68ee9c",
+      "message": "test(motion): 新增 P0 批次 stagger 与新版式专项测试",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T14:48:40Z",
+      "committer_date": "2026-11-29T14:48:40Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "40d73a6b5652bb46e2c3988fd81085e6f1a24b11",
+      "message": "feat(sandbox): 沙箱同步动效词表、交错入场钩子与 statement/chapter 版式",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T14:48:36Z",
+      "committer_date": "2026-11-29T14:48:36Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "47e3dfc2439b87f7e8a81f4411ebeeef90ae9e76",
+      "message": "feat(runtime): standalone 端交错入场与章节页渲染，修复 runSlideAnimations 未定义引用",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T14:48:36Z",
+      "committer_date": "2026-11-29T14:48:36Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "830c3057a628e71a41c7dea9c242b7052e12a136",
+      "message": "feat(layout): 新增 statement 宣言与 chapter 章节过渡页版式",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T14:48:28Z",
+      "committer_date": "2026-11-29T14:48:28Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "58b2dd655503bf9a50a16f3861688b5f57d96b2e",
+      "message": "feat(ui): 页面检查器新增交错入场配置",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T14:48:28Z",
+      "committer_date": "2026-11-29T14:48:28Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "f22d7a3037db7aac6bedbd5e0a921298e4faadc2",
+      "message": "feat(transition): 转场词表扩充至 10 种（黑场/闪光/溶解/水墨/擦除）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T14:48:21Z",
+      "committer_date": "2026-11-29T14:48:21Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "c61798b6a42b1fe74529a65f03910297b7c7c345",
+      "message": "feat(motion): 入场动效预设扩充至 12 种并统一交错延迟公式",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T14:48:21Z",
+      "committer_date": "2026-11-29T14:48:21Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "200f268cc331084898f3aa791c3a9d52dbb51752",
+      "message": "feat(compiler): 页面级 stagger 与章节序号的协议解析与推导",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T14:48:15Z",
+      "committer_date": "2026-11-29T14:48:15Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "096ecc7f3de73043948d22f44819c1e76a9adfe5",
+      "message": "feat(flags): 扩充构建期开关——motionStagger、入场动效 5 项与 statement/chapter 版式",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T14:48:15Z",
+      "committer_date": "2026-11-29T14:48:15Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ef39e51a31653905fe06d05a752b4899b5298adc",
+      "message": "docs(p0-plan): 新增演示效果增强 P0 批次实施方案（已实施）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T14:48:08Z",
+      "committer_date": "2026-11-29T14:48:08Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "3dbd9cb7c706641e4f9b25c224b94f79f9545a10",
+      "message": "docs(lanshu): 新增 lanshu-html-ppt-templates 演示效果分析与移植评估报告",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T14:48:08Z",
+      "committer_date": "2026-11-29T14:48:08Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "fe59329409722e67fede0fe55e0298337f3a4b57",
+      "message": "update feature flag",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T12:53:30Z",
+      "committer_date": "2026-11-29T12:53:30Z",
+      "login": "famotime"
+    },
     {
       "sha": "f58dec54aad3bb684340353cfcac04edf025f34d",
       "message": "feat(align): 新增元素对齐高级配置并修复有序列表序号渲染",

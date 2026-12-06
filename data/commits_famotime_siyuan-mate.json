@@ -1,7 +1,25 @@
 {
-  "pushed_at": "2026-11-28T15:07:58Z",
-  "count": 227,
+  "pushed_at": "2026-11-29T15:01:12Z",
+  "count": 229,
   "commits": [
+    {
+      "sha": "33ab202ccabd5d101b455d1c62cd7a7c7ee25177",
+      "message": "fix(chat): 修复分体按钮菜单底栏遮挡与悬浮高亮异常",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T04:27:09Z",
+      "committer_date": "2026-11-29T04:27:09Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "b49f01292c8a92acb420ee3106ca7def1bc53830",
+      "message": "fix(chat): 快捷命令持久化改用插件文件存储解决重启丢失问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T03:55:08Z",
+      "committer_date": "2026-11-29T03:55:08Z",
+      "login": "famotime"
+    },
     {
       "sha": "9c6769d28b6d4bffe5eb56509c9f4f1128b1e99a",
       "message": "fix(chat): 优化分体按钮下拉菜单自适应向上弹出避免底部遮挡",

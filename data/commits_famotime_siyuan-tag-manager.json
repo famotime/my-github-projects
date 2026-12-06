@@ -1,7 +1,88 @@
 {
-  "pushed_at": "2026-11-18T15:43:42Z",
-  "count": 70,
+  "pushed_at": "2026-12-06T02:26:29Z",
+  "count": 79,
   "commits": [
+    {
+      "sha": "b758edce54459b392601f085dc499dc9846b975c",
+      "message": "ci(release): 纳入锁文件并升级发布流水线至 Node 24",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:26:13Z",
+      "committer_date": "2026-12-06T02:26:13Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "5c8d882e313455aba4128bdc92c185177136a2d1",
+      "message": "chore(release): 升级版本至 v1.0.0",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:22:24Z",
+      "committer_date": "2026-12-06T02:22:24Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "13f7b01cb796b2169d3ad0fe38d041268f320e90",
+      "message": "feat(release): 统一发版流程并支持发布 GitHub 草稿态预审",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:56:22Z",
+      "committer_date": "2026-12-06T00:56:22Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "a94541a60400334ba93d0fd64317be2bd2bc4425",
+      "message": "update: 文案和文档刷新",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T04:24:59Z",
+      "committer_date": "2026-12-05T04:24:59Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "852c730070357664626b68ff48efed5d05f30f40",
+      "message": "feat(batch-delete): 支持影响明细展开、引用复制与跳转",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T04:15:02Z",
+      "committer_date": "2026-12-05T04:15:02Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "3b72235cc4a73a33a474755f4767977ff27308d7",
+      "message": "update: 文案和文档刷新",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T03:20:45Z",
+      "committer_date": "2026-12-05T03:20:45Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "be56e26c348fa3b9220f2a61fc99df78a4ccb11b",
+      "message": "feat(batch-ops): 统一全景树多选并支持批量清理与影响确认",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T03:18:38Z",
+      "committer_date": "2026-12-05T03:18:38Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "6500ac162d49fbc9fbfcd817cfd41ef256c556a4",
+      "message": "refactor(settings): 合并伴生推荐至偏好设置并优化开关与 Tooltip 交互",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T02:45:09Z",
+      "committer_date": "2026-12-05T02:45:09Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "aad0211e41b2333ba1bd1ae7c08424449cabbe89",
+      "message": "fix(ui): 修复偏好设置弹窗选项同行对齐与文字层级区分",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T02:28:10Z",
+      "committer_date": "2026-12-05T02:28:10Z",
+      "login": "famotime"
+    },
     {
       "sha": "c840d355acf62b1df62fefd4368ed0d4f5bfb1d7",
       "message": "docs: 刷新状态机审计文档修复状态并记录实施决策",
