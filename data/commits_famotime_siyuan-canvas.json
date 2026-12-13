@@ -1,7 +1,25 @@
 {
-  "pushed_at": "2026-11-17T15:15:47Z",
-  "count": 323,
+  "pushed_at": "2026-12-13T13:37:13Z",
+  "count": 325,
   "commits": [
+    {
+      "sha": "dacbb025ff62b7d570a41263c37c5c19ae82f7ca",
+      "message": "ci(release): 升级发布流水线 Actions 至 Node 24 支持版本",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:29:35Z",
+      "committer_date": "2026-12-06T02:29:35Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1899d4a999876d7f9bd6628944b54f76736af16f",
+      "message": "feat(release): 统一发版流程并支持发布 GitHub 草稿态预审",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:56:16Z",
+      "committer_date": "2026-12-06T00:56:16Z",
+      "login": "famotime"
+    },
     {
       "sha": "f3f1e4275de039f34fe4e45c78ee1880196a1dab",
       "message": "docs(canvas): 刷新隐式状态机优化落地状态与验证记录",

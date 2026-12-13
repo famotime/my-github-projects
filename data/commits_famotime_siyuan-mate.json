@@ -1,7 +1,214 @@
 {
-  "pushed_at": "2026-11-29T15:01:12Z",
-  "count": 229,
+  "pushed_at": "2026-12-13T01:07:06Z",
+  "count": 252,
   "commits": [
+    {
+      "sha": "3be687cafdb9d08f4cc5c58d6a77e1de6e13acd5",
+      "message": "refactor(chat,utils): 修复对话抽屉与工具链 6 项 P2 隐式状态机缺陷",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-13T00:51:53Z",
+      "committer_date": "2026-12-13T00:52:20Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "af888e12edf32d2dec130a09500333479c2ffbbc",
+      "message": "refactor(core): 修复六项核心状态机竞态与校验边界问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-13T00:50:12Z",
+      "committer_date": "2026-12-13T00:50:23Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "d2d7975795e221fd2c996ce487390f24134e9180",
+      "message": "refactor(views): 收敛记忆庭院与书斋视图的隐式状态机",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-13T00:48:34Z",
+      "committer_date": "2026-12-13T00:48:52Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "fc4b42023be8e9644347bfc82d037d2fd237f382",
+      "message": "fix(views): 修复 PersonaPane 异步互斥锁残留 disabled 阻塞连续点击问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-13T00:44:07Z",
+      "committer_date": "2026-12-13T00:44:19Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "5d023a815d37cae0f1fa73dbab5d10590b4bff9e",
+      "message": "refactor(chat): 修复对话抽屉与宿主入口 6 项隐式状态机缺陷",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-13T00:41:26Z",
+      "committer_date": "2026-12-13T00:41:43Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "bd6ac97442e1b24542a59466f34cd4c11bae6dab",
+      "message": "refactor(dock,game): 收敛浮窗挂件、移动胶囊与大暴走遮罩的隐式状态机",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-13T00:39:03Z",
+      "committer_date": "2026-12-13T00:39:19Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "579e402e1339f4429c0fcff4c8c4650b23b70f8c",
+      "message": "refactor(views): 修复记忆庭院与书斋组件的隐式状态机缺陷",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-13T00:38:42Z",
+      "committer_date": "2026-12-13T00:38:55Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "7d41d90d1da0b925af85ff99c6220ee6e61283e3",
+      "message": "fix(fsm,mystery): 修复 Vue 代理下状态机阶段判等及对证选项碎片软提示兼容",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T17:02:08Z",
+      "committer_date": "2026-12-12T17:02:21Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "a98fe4f3b0714884fd28b22af16820d9b7e79460",
+      "message": "fix(bus): 兼容无头测试宿主已安装插件但无 DOM 句柄的 openPluginNativeUIInternal 兜底路径",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T16:59:47Z",
+      "committer_date": "2026-12-12T17:00:00Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1dd210c4a18f53f0d350c3595b41cc9cbb6170e0",
+      "message": "refactor(orchestrator): 收敛演示浮窗、待决会话与编排状态机",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T16:55:36Z",
+      "committer_date": "2026-12-12T16:58:20Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "885afa5168d9ecf39fbc5e3b4412f5e0e0174c81",
+      "message": "refactor(memory): 加固记忆、写队列与通知记录器的状态机与生命周期",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T16:55:15Z",
+      "committer_date": "2026-12-12T16:58:15Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "6f33839ec5767135f82b75d487d5c724dae73340",
+      "message": "refactor(core): 显式化运行时基础设施 8 项隐式状态机并补全单测",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T16:55:08Z",
+      "committer_date": "2026-12-12T16:58:15Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "b97f96d674501d801ae493bf30b6a179432b4ed1",
+      "message": "refactor(bus,game): 修复总线桥接、适配器与游戏引擎 P1 状态机缺陷",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T16:54:44Z",
+      "committer_date": "2026-12-12T16:55:03Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ccc1054a73f5870b286e7e27de6869da1837fc70",
+      "message": "refactor(domain): 修复角色状态机、书斋与谜题导演三处 P1 隐式状态问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T16:54:27Z",
+      "committer_date": "2026-12-12T16:54:41Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "598a746a0192ba1659a5c451ff9e47d64c8f9fce",
+      "message": "fix(core): 优化 MysteryEngine 串行写队列空闲路径消除微任务延迟",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T16:48:04Z",
+      "committer_date": "2026-12-12T16:48:15Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1b36843c54f82e8880cc9f03b3eb4288b11fa0b5",
+      "message": "fix(chat-drawer): 收敛对话回合、会话持久化与语音录制显式状态机",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T16:44:55Z",
+      "committer_date": "2026-12-12T16:45:09Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "709340d2ca20214a06132c9899c91bef17774703",
+      "message": "fix(runtime): 修复待决意图否定反转与网关信号/超时竞态",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T16:42:23Z",
+      "committer_date": "2026-12-12T16:42:56Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ac1a3119a97031d4cd6e0a94ce5d40ebee82078a",
+      "message": "fix(views): 修复护盾确认与记忆中枢视图隐式状态机缺陷",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T16:42:14Z",
+      "committer_date": "2026-12-12T16:42:26Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1152cb778792ff577cf066c637b283475af7c7ec",
+      "message": "fix(study): 修复书斋视图与拖拽编辑器隐式状态机竞态缺陷",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T16:41:47Z",
+      "committer_date": "2026-12-12T16:42:02Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "79be9173fb05fad610828b6903eef1527eaa6a07",
+      "message": "fix(core): 修复身世持久化竞态、扫叶扣费原子性与LLM超时未中止缺陷",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T16:41:13Z",
+      "committer_date": "2026-12-12T16:41:30Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "516abd421d1898859c26eac951a0aa048c7a79ec",
+      "message": "refactor(core,ui): 完成核心与表现层模块解耦及单源配置重构",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T16:29:52Z",
+      "committer_date": "2026-12-12T16:29:52Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "cf3eb1d7e3be984a1dd80ab28328b9b2dcccfa6b",
+      "message": "ci(release): 升级发布流水线 Actions 至 Node 24 支持版本",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:29:37Z",
+      "committer_date": "2026-12-06T02:29:37Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "18e275572adb85a4fa86dc43aefa0b166b45c4f4",
+      "message": "feat(release): 统一发版流程并支持发布 GitHub 草稿态预审",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:56:18Z",
+      "committer_date": "2026-12-06T00:56:18Z",
+      "login": "famotime"
+    },
     {
       "sha": "33ab202ccabd5d101b455d1c62cd7a7c7ee25177",
       "message": "fix(chat): 修复分体按钮菜单底栏遮挡与悬浮高亮异常",

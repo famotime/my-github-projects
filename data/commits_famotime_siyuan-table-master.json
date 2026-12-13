@@ -1,7 +1,178 @@
 {
-  "pushed_at": "2026-11-20T15:42:39Z",
-  "count": 110,
+  "pushed_at": "2026-12-09T15:12:15Z",
+  "count": 129,
   "commits": [
+    {
+      "sha": "1bdc76a9fb7f4c7e85605dabc0c07f19d4faa9f5",
+      "message": "fix(chart): 兼容思源退化 HTML 表格并加固图表化提取与数值解析",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-09T15:12:04Z",
+      "committer_date": "2026-12-09T15:12:04Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "371f5a33ac201199323ec388bc37c3e5f097110a",
+      "message": "feat(html-editor): 支持表格边框色编辑并优化悬浮提示",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-09T14:01:24Z",
+      "committer_date": "2026-12-09T14:01:24Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "3cbdd64b6c0909cd7e05395885609ec88a0a1ab5",
+      "message": "ci(release): 升级发布流水线 Actions 至 Node 24 支持版本",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:29:40Z",
+      "committer_date": "2026-12-06T02:29:40Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "b3daf3021cc7bcb00db93bae95b148e0003a75c8",
+      "message": "feat(release): 统一发版流程并支持发布 GitHub 草稿态预审",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:56:22Z",
+      "committer_date": "2026-12-06T00:56:22Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "b6a450ab20e339312b41218cfeb7c528dbbbe852",
+      "message": "refactor: RF-214 落地 9 项审计决策 —— 行拆分统一、合并单元格展开、命名与 lint 收敛",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-21T02:17:37Z",
+      "committer_date": "2026-11-21T02:17:37Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "27a5ab49b1ba8c4d65f7587905a1ac0faa8b851a",
+      "message": "fix: 全库审计修复 —— 8 处运行时缺陷、tsc 44→0、死代码与 i18n 收敛",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-21T01:56:11Z",
+      "committer_date": "2026-11-21T01:56:11Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "af842863694cd34b3ba5725b91618cd590109897",
+      "message": "docs: 历史发布文章与素材归档至 docs/reference 子目录",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-21T01:56:02Z",
+      "committer_date": "2026-11-21T01:56:02Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "2d7f9fdea759f9e57a06a8903ec5fd1958a24212",
+      "message": "docs: 第三轮重构文档刷新 —— 状态置 done、执行日志与架构索引同步",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-21T00:35:28Z",
+      "committer_date": "2026-11-21T00:35:28Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "3aa1d02a3032d292e99d4888e54f429ab8a57519",
+      "message": "refactor: RF-210 DragReorder 拖拽状态收敛为单一 DragState",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-21T00:32:41Z",
+      "committer_date": "2026-11-21T00:32:41Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "632fb7d7c44377cbdb894b46f48abe922143b837",
+      "message": "refactor: RF-206/209/212 HTML 对话框冲突检测、格式刷退出转移与快照补全",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-21T00:29:25Z",
+      "committer_date": "2026-11-21T00:29:25Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1a4a473301ffa629b2b6868d84021b7ffa5a9936",
+      "message": "refactor: RF-205/208/211 QuickCalc 竞态守卫、常量收编与剪贴板生命周期",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-21T00:27:00Z",
+      "committer_date": "2026-11-21T00:27:00Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "e2b218c2d679a192b98d7243f50fdc91a65b4769",
+      "message": "refactor: RF-204/213 Dock 多选缓存显式退出转移与状态写路径收敛",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-21T00:24:10Z",
+      "committer_date": "2026-11-21T00:24:10Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "124648e269d7acdc60a72db5b1a49b135e9247c8",
+      "message": "refactor: RF-203 命令成功状态返回与坐标推演收编钳制",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-21T00:21:45Z",
+      "committer_date": "2026-11-21T00:21:45Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "2fdc9474fa8e7a7a8de341f196b660771c140cb3",
+      "message": "refactor: RF-201/202 编辑器装载状态机与 flush 异常路径清理",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-21T00:15:26Z",
+      "committer_date": "2026-11-21T00:15:26Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "d445df37ac6c6843b9209013262d183bde433cf0",
+      "message": "docs: 第三轮隐式状态机审计报告落盘与处置计划登记（RF-201~213）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-21T00:12:16Z",
+      "committer_date": "2026-11-21T00:12:16Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "306d57a931ee88aea521032edff2d44cf8156dcf",
+      "message": "docs: 遗留项处置同步 —— 计划、架构索引与开发文档",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-20T23:13:23Z",
+      "committer_date": "2026-11-20T23:13:23Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ffd5545bf834b5121875afbd5eed1eea69d994dc",
+      "message": "refactor: 遗留项改进 RF-113~119 —— 纯函数约定、常量化与监听器注册表",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-20T23:13:23Z",
+      "committer_date": "2026-11-20T23:13:23Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "0d4a52cbb66a6cbe6b32abc7f9aefc309e3321b1",
+      "message": "docs: 第二轮重构文档刷新 —— 架构索引、重构计划与 AGENTS.md 同步",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-20T23:06:31Z",
+      "committer_date": "2026-11-20T23:06:31Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "0f9aeb2ce5eaba3a71ee9412c6a9b11941b2dc8e",
+      "message": "refactor: 第二轮重构 RF-101~112 —— 修复行为缺陷、收编重复实现与结构拆分",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-20T23:06:25Z",
+      "committer_date": "2026-11-20T23:06:25Z",
+      "login": "famotime"
+    },
     {
       "sha": "36714cb85f73525e18a1a547273ab59be869874f",
       "message": "docs: update",

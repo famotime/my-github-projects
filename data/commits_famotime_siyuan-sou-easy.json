@@ -1,7 +1,97 @@
 {
-  "pushed_at": "2026-11-28T13:03:19Z",
-  "count": 217,
+  "pushed_at": "2026-12-13T09:36:33Z",
+  "count": 227,
   "commits": [
+    {
+      "sha": "6da557cbad8f9a12b66a349e3e016ccc3520d72a",
+      "message": "chore(release): 升级版本至 v2.1.1",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-13T09:36:21Z",
+      "committer_date": "2026-12-13T09:36:21Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "fb6855e17c4ac919b8b2f7cf5a2b448232613901",
+      "message": "docs: update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-13T09:36:03Z",
+      "committer_date": "2026-12-13T09:36:03Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "dd2b8d2935fa011f5df03845117e049659468f87",
+      "message": "fix(global): 随文档树自动同步笔记本筛选列表并清理失效记忆",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T13:08:06Z",
+      "committer_date": "2026-12-12T13:08:06Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "5f08359297db594b265e7086c11f79af6c271d2b",
+      "message": "chore(release): 升级版本至 v2.1.0",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-11T14:47:32Z",
+      "committer_date": "2026-12-11T14:47:32Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "bddd42e2e6bbf4703c2df2a8394bbd4a5491cbb8",
+      "message": "docs: update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-11T14:46:56Z",
+      "committer_date": "2026-12-11T14:46:56Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "7ad87799d418b676a5a1ca4ad45ccdaf00034469",
+      "message": "docs: update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-11T14:44:30Z",
+      "committer_date": "2026-12-11T14:44:30Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "565f6044f9fc2f1c51d87602b604dffa30af3e86",
+      "message": "docs: 补充 v2.1.0 更新日志与搜索功能操作指南",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-11T14:08:11Z",
+      "committer_date": "2026-12-11T14:08:11Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "8e91d4125c5bac20a7cc5e38f61f156f6c0d0c5d",
+      "message": "fix(hotkey): 调整全库搜索默认热键并消除设置重复条目",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-11T14:08:02Z",
+      "committer_date": "2026-12-11T14:08:02Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "23dd2b05c38a0ec1d0c6b28a928fa689ad16325f",
+      "message": "ci(release): 升级发布流水线 Actions 至 Node 24 支持版本",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:29:40Z",
+      "committer_date": "2026-12-06T02:29:40Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "f8b5b26103e562c62a4fc9b0c95aa1d4b86367ed",
+      "message": "feat(release): 统一发版流程并支持发布 GitHub 草稿态预审",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:56:21Z",
+      "committer_date": "2026-12-06T00:56:21Z",
+      "login": "famotime"
+    },
     {
       "sha": "ee1d3d87df4c6dcad4aff2b54b4f28fea05b0a4f",
       "message": "feat(global-search): 支持右侧栏搜索结果点击后变色区分已访问条目",

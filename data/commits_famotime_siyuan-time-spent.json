@@ -1,7 +1,232 @@
 {
-  "pushed_at": "2026-10-19T12:39:09Z",
-  "count": 68,
+  "pushed_at": "2026-12-12T12:40:27Z",
+  "count": 93,
   "commits": [
+    {
+      "sha": "48b13c9810519a430e623087ab46c558263c3917",
+      "message": "chore(release): 升级版本至 v0.9.3",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T12:40:15Z",
+      "committer_date": "2026-12-12T12:40:15Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "a296c3eb8964615497c57d53db25fc0243b223e8",
+      "message": "docs: update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T12:39:24Z",
+      "committer_date": "2026-12-12T12:39:24Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "f7cb40d1c6c651a758130ed4f528cd66b4d5373f",
+      "message": "refactor(ui): 将插件界面 emoji 图标替换为 Lucide 图标",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-12T11:31:10Z",
+      "committer_date": "2026-12-12T11:31:10Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "12dbbd77fdd4b826c5e44ef010bff53c5b7d6e22",
+      "message": "fix(calendar): 提升设备角标浅色对比并收紧周视图显示门槛",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-10T14:56:55Z",
+      "committer_date": "2026-12-10T14:56:55Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "eb74227035b583a2eeb6383f5991b5ae988ee349",
+      "message": "feat(calendar): 用 Lucide 线框图标标识桌面与移动端计时来源",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-10T14:05:01Z",
+      "committer_date": "2026-12-10T14:05:01Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "c8ef6713067f783bc0d5cabe7e756d33551d1b7e",
+      "message": "docs: update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-08T15:43:50Z",
+      "committer_date": "2026-12-08T15:43:50Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "74d7b1fa08f398670f672c93c92d04896bb78c67",
+      "message": "fix(style): 隔离 Tailwind 工具类防止破坏思源表格横向滚动条",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-08T15:42:10Z",
+      "committer_date": "2026-12-08T15:42:10Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "9c463b17fe48e44eebd8fb0b9be036fb5da3c966",
+      "message": "feat(task-sync): 支持拾事任务级专注归因与日历计划块叠加",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:46:08Z",
+      "committer_date": "2026-12-06T02:46:08Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "9aa2ed93e31581ff9353eae9265ed670fb318bc3",
+      "message": "ci(release): 升级发布流水线 Actions 至 Node 24 支持版本",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:29:41Z",
+      "committer_date": "2026-12-06T02:29:41Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "2ce7f273ddf9374bcbdf969b0d1a19ff3daf1afa",
+      "message": "feat(release): 统一发版流程并支持发布 GitHub 草稿态预审",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:56:23Z",
+      "committer_date": "2026-12-06T00:56:23Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "bf180cbab018ae10126b386805eb4f61c5cf4ad2",
+      "message": "docs: 刷新项目结构与 README，回写重构计划终态",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-09T17:07:37Z",
+      "committer_date": "2026-11-09T17:07:37Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "7a84c2201890a5ff1b5652c437a371656126ab0a",
+      "message": "chore(cleanup): 清理死代码与断链死设置",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-09T17:05:42Z",
+      "committer_date": "2026-11-09T17:05:42Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "a7e52d5d9786d4f83ea095263c855767a80b1952",
+      "message": "refactor(charts): 趋势图 option 公共骨架收敛，渐变构建函数化",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-09T17:04:32Z",
+      "committer_date": "2026-11-09T17:04:32Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "69a0615b6a5dc883bbbb2aee9fb551cbfb243418",
+      "message": "refactor(dashboard): 抽出看板数据/目标/KPI composable 与日历布局纯函数",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-09T17:01:40Z",
+      "committer_date": "2026-11-09T17:01:40Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "6977500b9e8781f909575cf26553e7d1b3048589",
+      "message": "refactor(theme): 统一明暗主题检测为 useThemeMode composable",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-09T16:39:31Z",
+      "committer_date": "2026-11-09T16:39:31Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "8a38bbeec32b179dc12d3dc349f4b918461086ec",
+      "message": "refactor(setting): 设置面板声明式改造，1530 行收敛至 schema + 工厂",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-09T16:34:31Z",
+      "committer_date": "2026-11-09T16:34:31Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "4e05d75aaf5d75f572dd1075d8e4bdb9647c7cf0",
+      "message": "refactor(format): 收敛公共格式化与聚合逻辑至 utils/format.ts",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-09T16:19:38Z",
+      "committer_date": "2026-11-09T16:19:38Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "aa1d6369031ba170ec82188d7dc02dc34251b56e",
+      "message": "refactor(bus): 抽离灵犀工具纯逻辑层，修复假数据与 AI 配置重复映射",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-09T16:06:45Z",
+      "committer_date": "2026-11-09T16:06:45Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "d03b68ca8adb033250259841235e77b619db8347",
+      "message": "refactor(pomodoro): 清除 AFK 守卫死链路，抽出计时纯函数",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-09T15:55:15Z",
+      "committer_date": "2026-11-09T15:55:15Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "57519f068156bd20e9fdd630107511a00ea17583",
+      "message": "fix(tracker): 缓存 bound 处理器引用，修复 stop() 无法解绑监听的缺陷",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-09T15:55:15Z",
+      "committer_date": "2026-11-09T15:55:15Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ee2686488300b7c48142c7f58ea4732395596c33",
+      "message": "refactor(pomodoro): 精简番茄钟设置项，收敛心流扩展开关",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-09T15:30:13Z",
+      "committer_date": "2026-11-09T15:30:13Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "35254582cc12b80f41b71ddce63072cb6584fbf4",
+      "message": "fix(bus): 完善文档标题解析逻辑，严禁纯 ID 裸露作为文档名称",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-01T16:01:22Z",
+      "committer_date": "2026-11-01T16:01:22Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "7a58e359ad086dfe49bbad770aa69a3be9aed3bd",
+      "message": "feat(bus): 实现 getRecentActivitySummary 真实会话统计与笔记库兜底",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-10-30T12:44:23Z",
+      "committer_date": "2026-10-30T12:44:23Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "6ae373b4e3664b0a6f8d7946640fb207a0f08a90",
+      "message": "feat(tracker): 支持看板动态合并实时会话与严格失焦计时，完善设置项Tooltip",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-10-28T07:03:35Z",
+      "committer_date": "2026-10-28T07:03:35Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "6bb58a8a0780f42e8db74d3be2d4ed16fc575291",
+      "message": "feat(bus): 扩展 LunariaBus 支持 pauseOrStopTimer 与 getRecentActivitySummary",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-10-27T14:16:51Z",
+      "committer_date": "2026-10-27T14:16:51Z",
+      "login": "famotime"
+    },
     {
       "sha": "7721c3388bb776d164ae1467a4c120c6f1457891",
       "message": "chore(release): 升级版本至 v0.9.2",

@@ -1,0 +1,258 @@
+{
+  "pushed_at": "2026-12-10T15:31:12Z",
+  "count": 28,
+  "commits": [
+    {
+      "sha": "f04b972bd28aab0c840227c7d7b64aabe3c7b435",
+      "message": "refactor: 块属性统一为 custom-fideas-* 并移除旧键兼容",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-10T15:31:04Z",
+      "committer_date": "2026-12-10T15:31:04Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "12527bcdd4413919fa649a1d167a9495af0e7d93",
+      "message": "refactor: 项目更名为 siyuan-flash-ideas（Flash Ideas / 闪念）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-10T15:26:35Z",
+      "committer_date": "2026-12-10T15:26:35Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1fb06ea9493ef07f38fdc968ecf0bb56bfe64450",
+      "message": "feat(triage): 炼化台卡片支持右上角关闭移除及短时撤销",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-08T13:25:19Z",
+      "committer_date": "2026-12-08T13:25:19Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "67e7bc334fbef1a85fdcaa58c74bc8cc86af9b52",
+      "message": "feat(settings): 新增诊断日志开关并默认关闭控制台输出",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-08T13:14:56Z",
+      "committer_date": "2026-12-08T13:14:56Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "dafd113fcf0202619b8bd5f66a4a93ae5a52f27d",
+      "message": "docs: update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-07T15:45:09Z",
+      "committer_date": "2026-12-07T15:45:09Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1613c0db67d1c5d54e6d2ab670ff1aa07ad46f34",
+      "message": "refactor(capture): 移除连记线程化与待办提醒功能",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-07T15:44:47Z",
+      "committer_date": "2026-12-07T15:44:47Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "aed20b894feaf0fec20623033138a4eac421a952",
+      "message": "feat(triage): 支持失效卡片标记批量清理及全卡双击跳转",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-07T15:32:43Z",
+      "committer_date": "2026-12-07T15:32:43Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "af5f74ea86fb15f3c5b82d0e3e79ec81f26d86c3",
+      "message": "feat(jump): 跳转原块时加载文档全文并增加区域高亮动画",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-07T15:21:45Z",
+      "committer_date": "2026-12-07T15:21:45Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "a8695ef92d78fee224245c26b0200d73895ec4f4",
+      "message": "fix(ui): 修复深色下拉对比度与紧凑模式下弹窗高度坍塌",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T15:59:41Z",
+      "committer_date": "2026-12-06T15:59:41Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "146a9e54f9f4f5f8b6c18e6f2e25a3ccf990a8fc",
+      "message": "docs(planning): 更新 Phase 5a 与 5b 完成状态并修复移动端文件导入构建问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T15:52:03Z",
+      "committer_date": "2026-12-06T15:52:03Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "9d4d261e66b3b1173a930f7d22c5604dc6b93d6e",
+      "message": "feat(capsule): 实现剪贴板智能动作芯片与截图一键 OCR (F11/F12)",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T15:50:08Z",
+      "committer_date": "2026-12-06T15:50:08Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "a62e8505ca25beade1b0096d63f801122ff22c12",
+      "message": "feat(capsule): 实现连记模式下 🧵 串成一串线程化写入 (F8)",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T15:47:52Z",
+      "committer_date": "2026-12-06T15:47:52Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "de29c3096f5de420e07d92a453196de60cd1249c",
+      "message": "feat(capsule): 实现 (( 块引用联想与收藏/最近目标快速切换 (F7/F10)",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T15:46:14Z",
+      "committer_date": "2026-12-06T15:46:14Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "5b6995681fd8be3dddafdceb2f8f5d34502fe14d",
+      "message": "feat(agent): 注册思源原生 Agent 双原子能力 (F5)",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T15:43:42Z",
+      "committer_date": "2026-12-06T15:43:42Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "9ad7007d6836e2d9025297747596422b2292cbf9",
+      "message": "feat(mobile): 实现移动端捕获抽屉与离线补写队列 (F3)",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T15:42:54Z",
+      "committer_date": "2026-12-06T15:42:54Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "4f9f467984d958689ea59b965d54078098ea3406",
+      "message": "feat(triage): 实现速记流与炼化台侧栏面板 (F2)",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T15:40:17Z",
+      "committer_date": "2026-12-06T15:40:17Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "adeb22639ca68b0921da56ee8ca30496908ade10",
+      "message": "fix(core): 修复捕获块 ID 提取与溯源属性并补齐跨设备历史查询 (F1)",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T15:37:26Z",
+      "committer_date": "2026-12-06T15:37:26Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ec1abd5314f4041c04547ccbb37f1c78058c0010",
+      "message": "docs(planning): 新增竞品调研与差异化功能规划报告",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T15:24:30Z",
+      "committer_date": "2026-12-06T15:24:30Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1b4b271395b3eb658848921924723bcbdd1f67c9",
+      "message": "style(settings): 将设置页重构为左侧导航栏与右侧配置区布局",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T14:34:40Z",
+      "committer_date": "2026-12-06T14:34:40Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "d4492ebcbb4c071215ce03169ab77020291c29c2",
+      "message": "refactor(ui): 合并胶囊与禅模式为统一可扩展画布",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T14:27:32Z",
+      "committer_date": "2026-12-06T14:27:32Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "99336bf6b5ee9ab99ab24168341ec1f469e40772",
+      "message": "feat(capture): 增强多目标路由、捕获预设、可搜索历史与桌面端托盘记忆",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T14:12:49Z",
+      "committer_date": "2026-12-06T14:12:49Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "43950d44418686f41180637094f2e00969dbe8b9",
+      "message": "fix(asset): 修复上传响应空指针与草稿附件丢失并增强图文粘贴",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T13:22:26Z",
+      "committer_date": "2026-12-06T13:22:26Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "2598889ef39136108dd9e63e7fdedc1fcc333d4a",
+      "message": "fix(capsule): 修复独立悬浮窗通信与克隆异常并优化交互体验",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T13:13:39Z",
+      "committer_date": "2026-12-06T13:13:39Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "632b46f345d49d36938c876a593abe92eaf0cb78",
+      "message": "test(lifecycle): 完成全链路回归测试与文档更新",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T12:22:01Z",
+      "committer_date": "2026-12-06T12:22:01Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "3f76d2bfd653e0c44e1fce98f83795a40fa9e3b8",
+      "message": "feat(ui): 实现双形态速记胶囊与禅模式专注写作卡片",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T12:20:44Z",
+      "committer_date": "2026-12-06T12:20:44Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "68e528582d51db8d5bce382e663ba138f3f62456",
+      "message": "feat(bridge): 实现双轨悬浮窗桥接与宿主命令集成",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T12:18:40Z",
+      "committer_date": "2026-12-06T12:18:40Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "5f2ea8bfabc7dd7bec69c32c83c493a37939cef9",
+      "message": "feat(core): 实现核心速记写入引擎与单元测试",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T12:15:58Z",
+      "committer_date": "2026-12-06T12:15:58Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "06ddaf7eec6f0b4749bca000e31a89d98c19d5f8",
+      "message": "build(scaffold): 初始化 siyuan-quick-capture 工程脚手架与测试基线",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T12:13:31Z",
+      "committer_date": "2026-12-06T12:13:31Z",
+      "login": "famotime"
+    }
+  ]
+}

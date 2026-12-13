@@ -1,7 +1,25 @@
 {
-  "pushed_at": "2026-12-06T02:26:29Z",
-  "count": 79,
+  "pushed_at": "2026-12-06T11:53:38Z",
+  "count": 81,
   "commits": [
+    {
+      "sha": "a636d91263007413a9c37e38b45b5916222b274a",
+      "message": "docs(architecture): 刷新第三轮重构计划、项目结构与说明文档",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T11:52:12Z",
+      "committer_date": "2026-12-06T11:52:12Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "38fcfb107b34ca9ed0ca190b335be258283142aa",
+      "message": "refactor(core): 完成第三轮模块解耦、单向流收敛与测试加固",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T11:51:56Z",
+      "committer_date": "2026-12-06T11:51:56Z",
+      "login": "famotime"
+    },
     {
       "sha": "b758edce54459b392601f085dc499dc9846b975c",
       "message": "ci(release): 纳入锁文件并升级发布流水线至 Node 24",

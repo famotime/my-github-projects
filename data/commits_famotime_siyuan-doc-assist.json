@@ -1,7 +1,124 @@
 {
-  "pushed_at": "2026-11-22T14:31:25Z",
-  "count": 337,
+  "pushed_at": "2026-12-13T07:20:21Z",
+  "count": 350,
   "commits": [
+    {
+      "sha": "a13e76ec1ae3725e415f543e9805a537da512151",
+      "message": "chore(release): 升级版本至 v2.0.0",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-13T07:20:15Z",
+      "committer_date": "2026-12-13T07:20:15Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "e386a2260da9a1bb153b9d09015e40ab848a2293",
+      "message": "docs: update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-13T07:20:01Z",
+      "committer_date": "2026-12-13T07:20:01Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "0ed97ee8c38c565c0f0bf13ad22bcbd686822fb7",
+      "message": "feat(dynamic-outline): 优化已打开文档分组标题样式与底色区分",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-09T16:37:53Z",
+      "committer_date": "2026-12-09T16:37:53Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "01bf47a560cf29e505a4e9cb357e1691eb49a3bd",
+      "message": "feat(key-info): 优化文档处理命令拖拽手柄图标与样式",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-09T16:16:53Z",
+      "committer_date": "2026-12-09T16:16:53Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "db0a70d1d5fe915727320d31e07c703659b6ed60",
+      "message": "feat(key-info): 调整侧边栏底部按钮布局并拆分复制功能",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-09T16:12:46Z",
+      "committer_date": "2026-12-09T16:12:46Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "4fa586869b7f5a902424bf0d27ea0253931c8458",
+      "message": "feat(key-info): 新增按标题归类与折叠关键内容功能",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-09T16:01:51Z",
+      "committer_date": "2026-12-09T16:01:51Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "522272e58a83ddf6a1deba637b62d6eece75c698",
+      "message": "fix(key-info): 避免引用块等容器块重复提取行内关键信息",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-09T15:40:01Z",
+      "committer_date": "2026-12-09T15:40:01Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "4b8ba8e975384b9856b6075cbca813efe7719739",
+      "message": "feat(floating-text): 悬浮文本弹窗支持拼音搜索并修复关闭竞态",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-08T13:15:04Z",
+      "committer_date": "2026-12-08T13:15:04Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "94ef8c64073b8fe5938de511f315543810a1c722",
+      "message": "ci(release): 升级发布流水线 Actions 至 Node 24 支持版本",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:29:35Z",
+      "committer_date": "2026-12-06T02:29:35Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "4f194607661f046be38fdfa21ae16c1b741814d1",
+      "message": "feat(release): 统一发版流程并支持发布 GitHub 草稿态预审",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:56:16Z",
+      "committer_date": "2026-12-06T00:56:16Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1807a3eb9db765e170d8282f3992c3a9b23f86ab",
+      "message": "feat(text-to-link): 文本转链接支持自动抓取网页标题并生成标题链接",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T16:07:36Z",
+      "committer_date": "2026-12-05T16:07:36Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "48b7518955af57b613a84f7d3fe0a221adf47e91",
+      "message": "feat(dynamic-outline): 灵动浮岛顶部悬浮文本按钮改用强调色显示",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-05T15:57:37Z",
+      "committer_date": "2026-12-05T15:57:37Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "74d03432a75aa235a1557bdacf119c2dc7a949a1",
+      "message": "fix(dynamic-outline): 实时同步正文中标题增删与结构调整变动",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T04:11:23Z",
+      "committer_date": "2026-11-29T04:11:23Z",
+      "login": "famotime"
+    },
     {
       "sha": "20ddf2dfcdfe5b14c481cdcadbce69ec11fa5dd9",
       "message": "feat(ai): 支持逐段翻译的正文标题翻译与断点续译",

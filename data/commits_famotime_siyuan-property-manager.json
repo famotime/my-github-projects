@@ -1,7 +1,61 @@
 {
-  "pushed_at": "2026-11-17T11:06:35Z",
-  "count": 97,
+  "pushed_at": "2026-12-11T14:58:48Z",
+  "count": 103,
   "commits": [
+    {
+      "sha": "7183690ef81cc618e595adbf7f87ae09d37632c7",
+      "message": "chore(release): 升级版本至 v2.0.2",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-11T14:58:37Z",
+      "committer_date": "2026-12-11T14:58:37Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "8be0cbfc84da617f1edddb39cda1ac42f5c37761",
+      "message": "docs: update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-11T14:58:18Z",
+      "committer_date": "2026-12-11T14:58:18Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "7676b3eb92570a6a51a32f8e2492e0b59ba8250f",
+      "message": "fix(doc-inline): 修复富文本标题误挂载与自适应宽度错位",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-11T14:51:09Z",
+      "committer_date": "2026-12-11T14:51:09Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "3d9b67b44943e62ef648ce65de8af5f3983d7609",
+      "message": "ci(release): 升级发布流水线 Actions 至 Node 24 支持版本",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:29:39Z",
+      "committer_date": "2026-12-06T02:29:39Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "cc5097bc3aac9054c8cfb75a3724afadae393c6b",
+      "message": "feat(release): 统一发版流程并支持发布 GitHub 草稿态预审",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:56:20Z",
+      "committer_date": "2026-12-06T00:56:20Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "36a82a7612e1d975501f3e9e12d52152aff18881",
+      "message": "fix(dock): 修复折叠栏滚动透明透底并支持搜索过滤栏联动吸顶",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-17T11:49:14Z",
+      "committer_date": "2026-11-17T11:49:14Z",
+      "login": "famotime"
+    },
     {
       "sha": "89d599a8c7dcdae06ca905f7737e81e9a54f978e",
       "message": "feat(refactor): 优化批量重命名交互与正则示例提示卡片",
