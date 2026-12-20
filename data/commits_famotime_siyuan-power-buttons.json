@@ -1,7 +1,34 @@
 {
-  "pushed_at": "2026-12-05T15:19:43Z",
-  "count": 151,
+  "pushed_at": "2026-12-14T15:20:56Z",
+  "count": 154,
   "commits": [
+    {
+      "sha": "11d223ca847edc18abc57e57f1fa2dd29159fc2c",
+      "message": "feat(dock): 侧栏默认左移及插件标题栏快捷入口优化",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-14T15:20:50Z",
+      "committer_date": "2026-12-14T15:20:50Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "418b941d5559b421715505f6d0c678e86df4eda5",
+      "message": "ci(release): 升级发布流水线 Actions 至 Node 24 支持版本",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:29:38Z",
+      "committer_date": "2026-12-06T02:29:38Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "d53efdd8217d16c2de8a881ba09833e911d639c8",
+      "message": "feat(release): 统一发版流程并支持发布 GitHub 草稿态预审",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:56:19Z",
+      "committer_date": "2026-12-06T00:56:19Z",
+      "login": "famotime"
+    },
     {
       "sha": "7ed7007c8c8f715ca8bfbfe82621692d4836f254",
       "message": "feat(dock): 新增插件侧栏快捷入口悬浮球与最近插件环形切换",

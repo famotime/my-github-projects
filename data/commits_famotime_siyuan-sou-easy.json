@@ -1,7 +1,25 @@
 {
-  "pushed_at": "2026-12-13T09:36:33Z",
-  "count": 227,
+  "pushed_at": "2026-12-16T15:14:39Z",
+  "count": 229,
   "commits": [
+    {
+      "sha": "71be731acc6afa8038b7d6dcb2af9a00d41c367f",
+      "message": "fix(global-search): 修复侧栏命中高亮未遵循设置且对比度不足问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-16T15:14:30Z",
+      "committer_date": "2026-12-16T15:14:30Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "0d4c09fe5805f1382e61329087a52c60b4d4b937",
+      "message": "feat(global-export): 新增搜索结果纯文本批量导出模式",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-15T12:36:43Z",
+      "committer_date": "2026-12-15T12:36:43Z",
+      "login": "famotime"
+    },
     {
       "sha": "6da557cbad8f9a12b66a349e3e016ccc3520d72a",
       "message": "chore(release): 升级版本至 v2.1.1",

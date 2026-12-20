@@ -1,7 +1,61 @@
 {
-  "pushed_at": "2026-12-11T13:42:52Z",
-  "count": 56,
+  "pushed_at": "2026-12-13T14:28:36Z",
+  "count": 62,
   "commits": [
+    {
+      "sha": "dfcc284f2db6da37637871fbee190a18705b6778",
+      "message": "refactor(task-panel): 简化标题层级显示并优化任务行空间布局",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-13T14:28:30Z",
+      "committer_date": "2026-12-13T14:28:30Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "5935a9ec9218ade507d2a3c06de592f3f20ba50a",
+      "message": "fix(timeline,calendar): 修复时间块重叠遮挡并联动排序选项",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T11:17:15Z",
+      "committer_date": "2026-12-06T11:17:15Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "7c7b5b2311442b832a83d4cbb57031f14c539a89",
+      "message": "feat(gtd): 将今日视图升级为日历并联动多日时间轴",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T07:52:53Z",
+      "committer_date": "2026-12-06T07:52:53Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ba5f39bc97144f8a578fa3dd14d9edaf11e70bf9",
+      "message": "refactor(core): 完成第三轮模块重构与测试文档刷新",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T04:45:27Z",
+      "committer_date": "2026-12-06T04:45:27Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "badb3fe962b2f0ace10f82f1027e72ea539d42ea",
+      "message": "feat(gtd): 升级拾事为轻量化 GTD 时间引擎并联动源时记",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:46:08Z",
+      "committer_date": "2026-12-06T02:46:08Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "0d546724d26024f36161728165424edd6cba69bd",
+      "message": "ci(release): 升级发布流水线 Actions 至 Node 24 支持版本",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:29:40Z",
+      "committer_date": "2026-12-06T02:29:40Z",
+      "login": "famotime"
+    },
     {
       "sha": "693bab2709a165af0e648641664aa12f6df17b5a",
       "message": "chore(release): 升级版本至 v1.0.0",

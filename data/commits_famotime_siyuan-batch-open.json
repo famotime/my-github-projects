@@ -1,0 +1,60 @@
+{
+  "pushed_at": "2026-12-19T08:31:46Z",
+  "count": 6,
+  "commits": [
+    {
+      "sha": "8d8abc098336079c513d6aec336ad53608a7d344",
+      "message": "Refine group editor and app scanning flows",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-19T08:31:38Z",
+      "committer_date": "2026-12-19T08:31:38Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "d030d295fe89060a0e92c523f05175ee162c3038",
+      "message": "Redesign group editor layout",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-19T08:15:19Z",
+      "committer_date": "2026-12-19T08:15:19Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "a26f6617ac90c3e129d9c9aeed80a6a396dabe6b",
+      "message": "Add app icons, open-tabs capture, and document paths to launch groups",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-19T07:32:53Z",
+      "committer_date": "2026-12-19T07:32:53Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1651cc5fbc6bba4bef76e98ed6269fdd1a6209a6",
+      "message": "Replace emoji with Lucide icons and simplify group cards",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-19T06:56:23Z",
+      "committer_date": "2026-12-19T06:56:23Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ac2accd04c7c5608f14d300fec9952e85842cacd",
+      "message": "Split the group editor into document and app tabs.",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-19T06:08:41Z",
+      "committer_date": "2026-12-19T06:08:41Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "cbfd26dbeef2888ea24d12a521e1b35f7149926a",
+      "message": "Add the SiYuan batch launcher plugin with current launch, command, and test work.",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-19T05:23:37Z",
+      "committer_date": "2026-12-19T05:23:37Z",
+      "login": "famotime"
+    }
+  ]
+}

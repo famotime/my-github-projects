@@ -1,7 +1,97 @@
 {
-  "pushed_at": "2026-12-03T16:04:10Z",
-  "count": 277,
+  "pushed_at": "2026-12-16T15:11:37Z",
+  "count": 287,
   "commits": [
+    {
+      "sha": "dc53515abdedfa9e7a5ab21504ae48be3c1e34f3",
+      "message": "fix(preview): 改用 CSS zoom 缩放视口以解决放映图片模糊问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-16T15:11:28Z",
+      "committer_date": "2026-12-16T15:11:28Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "a4ecd23ce5b1c1f3a9c29880abd3b64f311ef221",
+      "message": "fix(preview): 修复选中分栏文本块时辉光重绘导致的抖动",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-16T15:00:07Z",
+      "committer_date": "2026-12-16T15:00:07Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "40667b03cd9a1cd6c7c9dc8fa5dddb491100dd60",
+      "message": "fix(code-block): 修复多栏与4栏布局下代码块行间距异常变大的问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-14T13:28:25Z",
+      "committer_date": "2026-12-14T13:28:25Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "4c245ca2064c10d0ecf90227441e55a5186287ff",
+      "message": "fix(list): 修复多级嵌套子列表未持续缩进及间距过大问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-14T13:24:43Z",
+      "committer_date": "2026-12-14T13:24:43Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "e9d8b8d899785414b96b51f525700424cd9cc93e",
+      "message": "docs: update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-14T12:47:30Z",
+      "committer_date": "2026-12-14T12:47:30Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "a4789a0fab387f640aa70116cd93d3aa45d380bb",
+      "message": "feat(superblock): 支持列表项与多栏内嵌套超级块分栏排版",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-14T12:46:52Z",
+      "committer_date": "2026-12-14T12:46:52Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "5e076ff5505467ac4ce60b60f022f8f5fef37329",
+      "message": "feat(code-block): 复用思源高亮样式、支持行号开关并合并配置卡片",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-14T12:03:46Z",
+      "committer_date": "2026-12-14T12:03:46Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "658dab5f2ad70ae14e68b7e8810ab4ea043bb1cc",
+      "message": "fix(superblock): 修复列表项划选与多页签下转为超级块按钮不可用的问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-14T11:49:47Z",
+      "committer_date": "2026-12-14T11:49:47Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "8f09009ed31547cb412b4b7e67f58efa8124ccc0",
+      "message": "ci(release): 升级发布流水线 Actions 至 Node 24 支持版本",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:29:36Z",
+      "committer_date": "2026-12-06T02:29:36Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "6f83dddc236513d4bec882171ee469aaed5260f0",
+      "message": "feat(release): 统一发版流程并支持发布 GitHub 草稿态预审",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:56:17Z",
+      "committer_date": "2026-12-06T00:56:17Z",
+      "login": "famotime"
+    },
     {
       "sha": "bb83f18435ba1bf6327b14567a9b280d673cda3b",
       "message": "fix(bg-motion): 优化飘雪动态背景随机分布与视差飘落",
