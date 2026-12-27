@@ -1,7 +1,106 @@
 {
-  "pushed_at": "2026-11-19T21:38:54Z",
-  "count": 28,
+  "pushed_at": "2026-12-27T06:36:41Z",
+  "count": 39,
   "commits": [
+    {
+      "sha": "dca704c0be54d76f852417f01cfd9728cb1479f6",
+      "message": "chore(release): 升级版本至 v0.9.0",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-27T06:36:23Z",
+      "committer_date": "2026-12-27T06:36:23Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "b02ed7f0ab75faf6bb99d675ca3f4832b6e3b5fb",
+      "message": "chore(release): 完成上线前合规修复、多语言接入与变更日志更新",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-27T06:32:35Z",
+      "committer_date": "2026-12-27T06:32:35Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "278679e37051992d514f72f4baebc95ac78ec29e",
+      "message": "feat(transport): 支持文档属性视图随行检测对比与覆盖备份",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-27T06:26:46Z",
+      "committer_date": "2026-12-27T06:26:46Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "0ea439e8f8789870844697aef084eff74666a275",
+      "message": "fix(transport): 启动时静默预探测端口并修正 HTTP 0 错误提示",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-23T15:13:33Z",
+      "committer_date": "2026-12-23T15:13:33Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "eb1a944ab4b8b68d4d3480f2f93074f32c47ff1d",
+      "message": "ci(release): 升级发布流水线 Actions 至 Node 24 支持版本",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:29:36Z",
+      "committer_date": "2026-12-06T02:29:36Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "4ffcce49b2eb9072dc59408c96f9927e52750b4c",
+      "message": "feat(release): 统一发版流程并支持发布 GitHub 草稿态预审",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:56:17Z",
+      "committer_date": "2026-12-06T00:56:17Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "b12b1d8b2b37055009ff3725b95d8246b7e66f30",
+      "message": "chore(cleanup): 按评审决策移除 i18n 残留/兼容旧接口/未引用图标/funding 空块，补全仓库地址",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-19T23:24:43Z",
+      "committer_date": "2026-11-19T23:24:43Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "fecbe158631fed3c49e4dca30c4e39e532ee7086",
+      "message": "docs: 刷新项目结构文档（模板遗留清理轮）",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-19T23:21:27Z",
+      "committer_date": "2026-11-19T23:21:27Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "0b7daa4d22340f7a13d53ea7ba6d2270b7d6db02",
+      "message": "chore(lint): lint 错误清零（109 → 0）并保持 2 个刻意保留的 warn",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-19T23:21:26Z",
+      "committer_date": "2026-11-19T23:21:26Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "c86613b45dd2b8c61db97cf47cf0d7f888dc80e1",
+      "message": "chore(cleanup): 删除零引用模板遗留并清理配置与依赖",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-19T23:21:26Z",
+      "committer_date": "2026-11-19T23:21:26Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "4813b9e599ba4b2d831f8990cf86ccda3253c793",
+      "message": "fix(setting): 清 Token 重试成功但目标库无笔记本时如实提示，不再误报连接失败",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-19T23:21:17Z",
+      "committer_date": "2026-11-19T23:21:17Z",
+      "login": "famotime"
+    },
     {
       "sha": "bf54f95fe648bd84f01f9d57adf885923b43680a",
       "message": "docs: 遗留项改进轮收尾（discovery 专项测试与设置面板拆分）",

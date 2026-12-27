@@ -1,7 +1,79 @@
 {
-  "pushed_at": "2026-12-16T15:11:37Z",
-  "count": 287,
+  "pushed_at": "2026-12-27T02:55:47Z",
+  "count": 295,
   "commits": [
+    {
+      "sha": "42172713078b3bf5d372cb06970ed7b23da20008",
+      "message": "feat(ui): 转场高级设置折叠栏、自定义时长与沙箱动效同步",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-27T02:55:37Z",
+      "committer_date": "2026-12-27T02:55:37Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "b400d558d28bbd7c300a790b271fcbd16dd2dca7",
+      "message": "feat(export): 拉开黑场过渡与水墨晕染转场动效辨识度",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-27T02:35:30Z",
+      "committer_date": "2026-12-27T02:35:30Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "d568365c9557b46f8e050d4e5bb13c3f934e6835",
+      "message": "feat(ui): 页面转场支持跟随全局并新增统一动效按钮",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-27T02:25:04Z",
+      "committer_date": "2026-12-27T02:25:04Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "fb3406c14af2f8dd2c7385781a46d7ae09b2d1a2",
+      "message": "feat(ui): 优化页面版式悬停预览图构图样式",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-27T02:08:04Z",
+      "committer_date": "2026-12-27T02:08:04Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "aebad8a618210aed49e18cebb89d7a47a749aa6b",
+      "message": "fix(ui): 修复侧栏 Tooltip 遮挡截断并将常驻小字说明收敛为悬浮提示",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-27T01:56:11Z",
+      "committer_date": "2026-12-27T01:56:11Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "e183234c8d1215b1c3556d211ad2ad26aa254a08",
+      "message": "chore(docs): 更新仓库协作规范并清理 ESLint 冗余引号配置",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-27T01:45:06Z",
+      "committer_date": "2026-12-27T01:45:06Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ec43cd689f0fc33ba1dd2048b7b2e565f4df3759",
+      "message": "feat(ui): 转场动效选择器支持双列与单列自适应布局",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-27T01:45:02Z",
+      "committer_date": "2026-12-27T01:45:02Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "330595a48bade11ac9f80e4d54a9256fcf18b610",
+      "message": "feat(preview): 支持放映态原位分屏编辑模式",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-25T15:44:50Z",
+      "committer_date": "2026-12-25T15:44:50Z",
+      "login": "famotime"
+    },
     {
       "sha": "dc53515abdedfa9e7a5ab21504ae48be3c1e34f3",
       "message": "fix(preview): 改用 CSS zoom 缩放视口以解决放映图片模糊问题",

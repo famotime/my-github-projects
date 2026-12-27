@@ -1,7 +1,61 @@
 {
-  "pushed_at": "2026-11-13T04:59:26Z",
-  "count": 66,
+  "pushed_at": "2026-12-20T06:39:31Z",
+  "count": 72,
   "commits": [
+    {
+      "sha": "73e7c120ca51fd4e838cdea99b72e3d55f0dacab",
+      "message": "fix(provider): 供应商连接字段变更后即时同步派生配置",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T06:39:19Z",
+      "committer_date": "2026-12-20T06:39:19Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "31a641e4ad935a1628d0255e7eb35f9a7dbd4e57",
+      "message": "ci(release): 升级发布流水线 Actions 至 Node 24 支持版本",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:29:34Z",
+      "committer_date": "2026-12-06T02:29:34Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "da18d1dac9fed6ae16afac5e7fbd0625f3ce18f6",
+      "message": "feat(release): 统一发版流程并支持发布 GitHub 草稿态预审",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:56:15Z",
+      "committer_date": "2026-12-06T00:56:15Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "04919b33ae300fa6f2bda18598d194e7003e55bf",
+      "message": "fix(binding): 应用到所有接管项目时按模型类型匹配过滤",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T05:48:36Z",
+      "committer_date": "2026-11-29T05:48:36Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "262a7de2b8b39f9cdef002c561262ef2c8886a88",
+      "message": "feat(profile): 新增配置文件页面快速测试功能",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-29T05:31:42Z",
+      "committer_date": "2026-11-29T05:31:42Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "e6a8ff8052f75e1efccdcb7e33ef24bfff55ba81",
+      "message": "docs(all): 同步全仓国际化双语与状态机并发加固等最新进展至主文档与集成指南",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-11-14T03:10:36Z",
+      "committer_date": "2026-11-14T03:10:36Z",
+      "login": "famotime"
+    },
     {
       "sha": "6cac14ab5bd1513d2e22fd408cd693ade52c7b5f",
       "message": "refactor(state): 加固核心状态机并发一致性与界面交互状态收敛",

@@ -1,7 +1,187 @@
 {
-  "pushed_at": "2026-11-15T09:52:12Z",
-  "count": 107,
+  "pushed_at": "2026-12-23T14:38:12Z",
+  "count": 127,
   "commits": [
+    {
+      "sha": "97908d8bd0e2f939e6135847c1041f782b6e5386",
+      "message": "docs: update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-23T14:37:55Z",
+      "committer_date": "2026-12-23T14:37:55Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "544a5d48194936e663aa13eb9dec6a2fa38bfac1",
+      "message": "style(ui): 清除全仓 emoji 并统一演示模式图标与色系",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-23T14:37:13Z",
+      "committer_date": "2026-12-23T14:37:13Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "32aec7bf324847086b77a7d7fcad3ece513dd92a",
+      "message": "feat(ui): 优化设置页信息层级并统一全仓按钮样式规范",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-23T14:10:03Z",
+      "committer_date": "2026-12-23T14:10:03Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "4956b560252b9fdfc8b9ff3e0d628d1127060761",
+      "message": "feat(dashboard): 强化指标卡标题视觉与脉冲浮层并升级交互联动",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-23T13:48:22Z",
+      "committer_date": "2026-12-23T13:48:22Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "469a2bffb4c4c842252a9744e08355287208e207",
+      "message": "fix(table): 修复快捷操作栏Tooltip遮挡与透底并升级全局浮层",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-23T13:19:23Z",
+      "committer_date": "2026-12-23T13:19:23Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "5a82b0fd3ebed60ca74a7821b51e911c8c61228b",
+      "message": "feat(logo): 移除Google图标依赖并新增本地持久化缓存",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-23T13:09:43Z",
+      "committer_date": "2026-12-23T13:09:43Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "21c46572a17b751b52a8e9f1ef309e3696a8a7ac",
+      "message": "feat(calendar): 优化年视图展示形式并明确今日与逾期标记",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-23T13:01:13Z",
+      "committer_date": "2026-12-23T13:01:13Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "37ae4703681fefe5e4542a9786a7e85ad6e99b1e",
+      "message": "fix(calendar): 优化日历双栏布局并修复右侧明细卡片溢出",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-23T12:56:38Z",
+      "committer_date": "2026-12-23T12:56:38Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "3848c16af3576781cbf143be2099c72c1d3e9d40",
+      "message": "fix(export): 修复资产复盘切换年度与月度时数据与脉冲图未联动更新的问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T15:22:12Z",
+      "committer_date": "2026-12-20T15:22:12Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "cdcb44afc8d76fbc5c1122c96992d1699d72cc9b",
+      "message": "feat(analytics): 补齐年付差额条、结论条逾期直达、比价在用标与桑基流带下钻",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T15:20:32Z",
+      "committer_date": "2026-12-20T15:20:32Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "0666508e2b8d911f375600e8c01be3b301ff6d98",
+      "message": "feat(analytics): 优化复盘导出卡图形与打印墨水比并补齐无障碍支持",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T14:54:27Z",
+      "committer_date": "2026-12-20T14:54:27Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "cca1da4bb4faf3e5c563f97ef28e0e4bdecef01e",
+      "message": "feat(analytics): 新增分类结构热力、三层桑基流向、日历年视图与比价梯度条",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T14:53:30Z",
+      "committer_date": "2026-12-20T14:53:30Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "47de7591dff84149ef1d08c2e355203a3e0e2cfe",
+      "message": "feat(analytics): 新增原生 SVG 微型图、异常凸显与双热力联动",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T14:51:16Z",
+      "committer_date": "2026-12-20T14:51:16Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "64fc1d64276291b5c58d014c595f829dd6a1e4c4",
+      "message": "feat(analytics): 重构首屏决策架构、语义色板与全局自适应热力分档",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T14:48:44Z",
+      "committer_date": "2026-12-20T14:48:44Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "04f989a91eaf87d8cd584e772aeef2085c78bd83",
+      "message": "fix(ui): 修复比价弹窗遮罩、复盘对齐及列表与日历截断问题",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T14:44:27Z",
+      "committer_date": "2026-12-20T14:44:27Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "1d4f02b2f76966161d111062fc38d82769af85de",
+      "message": "fix(analytics): 统一多币种符号与金额格式化并补齐缺失图标",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T14:42:13Z",
+      "committer_date": "2026-12-20T14:42:13Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ff6e916f664b688f363e79c3a4a7102a216be8a8",
+      "message": "docs(analytics): 更新数据可视化与信息图表优化建议最终修订稿",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T14:42:03Z",
+      "committer_date": "2026-12-20T14:42:03Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "78f7814bd401a9fd25581f6c3f6e816871de0555",
+      "message": "docs: update",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T14:14:23Z",
+      "committer_date": "2026-12-20T14:14:23Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "7e19769deae82869c40d57039ae9490f8918c265",
+      "message": "ci(release): 升级发布流水线 Actions 至 Node 24 支持版本",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T02:29:34Z",
+      "committer_date": "2026-12-06T02:29:34Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "f95e302373149456a934489350984c9719c39e46",
+      "message": "feat(release): 统一发版流程并支持发布 GitHub 草稿态预审",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-06T00:56:15Z",
+      "committer_date": "2026-12-06T00:56:15Z",
+      "login": "famotime"
+    },
     {
       "sha": "fc261349b8bb0772d0ae4c981df4345e26844284",
       "message": "docs: 刷新审计文档状态表（遗留事项批量处理：9 项修复落地，42 修复+3 部分修复+1 延后，260 测试全绿）",

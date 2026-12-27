@@ -1,7 +1,61 @@
 {
-  "pushed_at": "2026-10-23T12:27:57Z",
-  "count": 15,
+  "pushed_at": "2026-12-25T15:12:53Z",
+  "count": 21,
   "commits": [
+    {
+      "sha": "4cbf4df12cff8df848eeb2553c77a42a52ce1073",
+      "message": "chore: 忽略 .workbuddy-ai/ 工具残留目录",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-25T15:12:44Z",
+      "committer_date": "2026-12-25T15:12:44Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "f06d7018e6e8fa4519c0cd3543f7aeb292c9d93a",
+      "message": "fix(website-updates-to-siyuan): 媒体下载走系统代理并加重试，修复X帖图片抓不到",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-25T14:40:40Z",
+      "committer_date": "2026-12-25T14:40:40Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "52f23cc187d04fba2ff49f12addf3b358466f3be",
+      "message": "feat(website-updates-to-siyuan): X抓取改用fxtwitter自定义UA并优化标题与元数据",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-25T14:30:14Z",
+      "committer_date": "2026-12-25T14:30:14Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "c287357f72d58a17ab2d48e908fd5630e7b4f373",
+      "message": "fix(website-updates-to-siyuan): 修复思源Token认证、X帖子抓取兜底、runtime-data不再跟踪",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-19T12:01:11Z",
+      "committer_date": "2026-12-19T12:01:11Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "c4cd3e0b326e17fc7f1f2ef7c745cacf00944eea",
+      "message": "chore(website-updates-to-siyuan): 忽略 tests/tmp 测试运行时生成的 fixture 目录",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-08T15:44:14Z",
+      "committer_date": "2026-12-08T15:44:14Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "4d18ae7d42a39e598b7a83d4543c79129fd6a7d7",
+      "message": "feat(website-updates-to-siyuan): 新增本地自动清理 + 思源令牌改用环境变量注入",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-08T15:43:04Z",
+      "committer_date": "2026-12-08T15:43:04Z",
+      "login": "famotime"
+    },
     {
       "sha": "ab32ebbdb73833ee7033982b58c17c67e3a8fa6b",
       "message": "fix(website-updates-to-siyuan): Windows 下改用子进程接管，规避 os.execve 段错误",

@@ -1,7 +1,79 @@
 {
-  "pushed_at": "2026-12-19T08:31:46Z",
-  "count": 6,
+  "pushed_at": "2026-12-20T09:00:43Z",
+  "count": 14,
   "commits": [
+    {
+      "sha": "548c9ec9c6881b7a164c25a1e515bb1e992cfc2c",
+      "message": "Let launch-group document search be selected with arrow keys and Enter.",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T09:00:10Z",
+      "committer_date": "2026-12-20T09:00:10Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "020b95618dcd72b8bb142e6a4d3f7921f214ddfe",
+      "message": "Split picker, detail, scan, and related-doc helpers so the plugin stays easier to test without changing runtime behavior",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T08:55:38Z",
+      "committer_date": "2026-12-20T08:55:38Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "b12aeb1908ca68a05ba4f6733ffd27cdcf611bf1",
+      "message": "Expand document items to child, forward-linked, and backlinked docs at launch.",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T08:40:23Z",
+      "committer_date": "2026-12-20T08:40:23Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "c4d8a7c029654affbc4d5d5e0fa7a5e885d4c34f",
+      "message": "Scan Windows apps from more sources and show shortcut targets without rewriting .lnk files.",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T08:15:01Z",
+      "committer_date": "2026-12-20T08:15:01Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "a5cd81b56408a5ebffaa7fcabb0fd9c0a15d6a0f",
+      "message": "Add a 16-color palette and random appearance for new launch groups.",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-20T06:38:11Z",
+      "committer_date": "2026-12-20T06:38:11Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "7edb950ddf390a683c7a87caa9e3034444e536f6",
+      "message": "Fix launch-group data loss, sync conflicts, and stale docs after the project audit.",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-19T09:38:44Z",
+      "committer_date": "2026-12-19T09:38:44Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "497a00071ed14e713d02b789643427e958d42f37",
+      "message": "Split launch, editor, and platform helpers so the plugin stays easier to test without changing runtime behavior.",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-19T08:51:36Z",
+      "committer_date": "2026-12-19T08:51:36Z",
+      "login": "famotime"
+    },
+    {
+      "sha": "ca2d57ea2309c22c6dc917b967a139efc5a4cc48",
+      "message": "Create launch groups only on save",
+      "author_name": "Quincy Zou",
+      "author_email": "quincy.zou@gmail.com",
+      "date": "2026-12-19T08:39:02Z",
+      "committer_date": "2026-12-19T08:39:02Z",
+      "login": "famotime"
+    },
     {
       "sha": "8d8abc098336079c513d6aec336ad53608a7d344",
       "message": "Refine group editor and app scanning flows",
